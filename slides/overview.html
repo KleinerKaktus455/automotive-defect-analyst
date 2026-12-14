@@ -48,14 +48,14 @@
 <div class="deck" id="deck">
 
 <section class="slide active">
-  <div class="kicker">Defense · 16 December 2026</div>
+  <div class="kicker">NHTSA complaint triage</div>
   <h1>Automotive Defect Analyst</h1>
   <p>A batch of NHTSA complaints becomes a checkable JSON record. A person decides whether to escalate. No paid API.</p>
   <p class="muted">Ford, Honda, and Toyota, model years 2017–2019. Complaints received in 2020–2024. A campaign match at model and year does not put a specific VIN in scope.</p>
 </section>
 
 <section class="slide">
-  <div class="kicker">Lead with this result</div>
+  <div class="kicker">Held-out classifier</div>
   <p class="sub">500 other complaints, held out from classifier tuning</p>
   <div class="big">0.533 → 0.626</div>
   <p>Category macro-F1: keywords, then TF-IDF plus logistic regression.</p>
@@ -112,7 +112,7 @@
   <div class="kicker">The limit that remains</div>
   <h2>Before a case opens, v2 usually stays quiet</h2>
   <p>On five of the seven early groups, v2 answers “no action” even though a matching investigation opens within a year. Once the summary can be read, the systematic miss is one group: B01, Explorer pillar trim, campaign 24V031.</p>
-  <p class="muted">Pooled accuracy of 0.775 hides that split. State 2 of 7 and 10 of 11 separately.</p>
+  <p class="muted">Pooled accuracy of 0.775 hides that split: 2 of 7 before opening, 10 of 11 in retrospect.</p>
 </section>
 
 <section class="slide">
@@ -136,14 +136,14 @@
 </section>
 
 <section class="slide">
-  <div class="kicker">Claims we keep narrow</div>
+  <div class="kicker">Scope of the results</div>
   <ul>
     <li>The 50 groups are the development set for escalation, not a held-out test.</li>
     <li>The F1 rise on those groups after 13 December is a label correction. The model was not rerun.</li>
     <li>The held-out classifier gain is categories only: 0.533 to 0.626.</li>
     <li>Early detection is weak. A campaign id is uncommon. A control with no investigation stays approximate when the two complaints describe different failures.</li>
   </ul>
-  <p class="muted">Write-up: REPORT.md. Code freeze is 15 December.</p>
+  <p class="muted">The full write-up is REPORT.md.</p>
 </section>
 
 </div>

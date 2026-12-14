@@ -1,141 +1,141 @@
-# Отчёт об оценке: Automotive Defect Analyst
+# Evaluation report: Automotive Defect Analyst
 
-Дата сверки эталона: 13 декабря 2026. Защита: 16 декабря, код замораживают 15 декабря.
+Gold review date: 13 December 2026.
 
-Система готовит для аналитика проверяемый JSON по группе жалоб NHTSA: категория дефекта, зарегистрированные последствия, признак повторяющейся проблемы, возможная отзывная кампания, рекомендация и ссылки. Эскалацию утверждает человек. Совпадение кампании по марке, модели и году не означает, что в неё входит конкретный VIN.
+The system prepares checkable JSON for an analyst from a group of NHTSA complaints: defect category, recorded consequences, a flag for a repeating problem, a possible recall campaign, a recommendation, and citations. A person approves escalation. A campaign match on make, model, and year does not mean a specific VIN is included.
 
-Платный API не используется. Все модели считаются на CPU.
+No paid API is used. Every model runs on CPU.
 
-## Какой результат показывать
+## Held-out classifier check
 
-Наиболее убедительная цифра не зависит от 50 групп, на которых систему дорабатывали. Классификатор проверяли на 500 других жалобах ODINO из `data/classifier_audit.json`. Эти записи не входили в настройку.
+The classifier check uses 500 other ODINO complaints in `data/classifier_audit.json`, separate from the 50 groups used while the system was revised. Those records were not part of tuning.
 
 | | macro-F1 | micro-F1 |
 |---|---:|---:|
-| Ключевые слова | 0,533 | 0,604 |
-| TF-IDF + логистическая регрессия | 0,626 | 0,684 |
+| Keywords | 0.533 | 0.604 |
+| TF-IDF + logistic regression | 0.626 | 0.684 |
 
-Эта проверка покрывает только категории жалоб, не решение об эскалации и не страницу PDF.
+This check covers complaint categories only. It does not cover the escalation decision or the PDF page.
 
-Основные 50 групп использовались и для сравнения версий, и для последующей доработки. На защите это нужно сказать отдельно. Числа по этим 50 группам ниже измеряют тот же набор, на котором выбирались правила v2.
+The 50 groups were used both to compare versions and to revise the system afterwards. The numbers for these 50 groups below measure the same set on which the v2 rules were chosen.
 
-## Данные
+## Data
 
-Область: Ford, Honda и Toyota, модельные годы 2017–2019, жалобы получены в 2020–2024. На входе 50 групп и 100 разных жалоб. Десять групп — вопросы вне источников, система должна отказаться. Сорок групп содержательные.
+Scope: Ford, Honda, and Toyota, model years 2017–2019, complaints received in 2020–2024. The input is 50 groups and 100 distinct complaints. Ten groups ask questions the sources do not answer, and the system must refuse. Forty groups are substantive.
 
-Положительная метка systematic означает, что подходящее расследование открыто в течение 365 дней после группы. Для 7 групп решение нужно принять до открытия дела, для 11 документов к дате анализа уже доступны. Для 22 контролей отрицательная метка сначала ставилась правилом реестра: нет расследования и опубликованной кампании в том же семействе компонента. Это приближение, не заключение по симптому.
+A positive systematic label means a suitable investigation opened within 365 days of the group. For 7 groups the decision has to be made before the case opens. For 11 groups the documents are already available on the analysis date. For 22 controls the negative label was first assigned by a registry rule: no investigation and no published campaign in the same component family. That is an approximation, not a conclusion about the symptom.
 
-Решение и номер кампании считаются на 36 из 40 содержательных групп. Не считаются B07, B10, B11 и после сверки ещё B35: связь с одной конкретной кампанией недостаточно определённа. Отказ считается на всех 50.
+The decision and the campaign number are scored on 36 of 40 substantive groups. B07, B10, B11, and, after the review, B35 are not scored: the link to one specific campaign is not definite enough. Refusal is scored on all 50.
 
-## Сверка эталона
+## Gold review
 
-13 декабря каждая из 22 отрицательных групп сопоставлена с расследованиями и кампаниями той же марки, модели и года. Для положительных групп текст жалобы сопоставлен с описанием кампании, а эталонная страница — с извлечённым разделом PDF. Перечень правок: `results/gold_audit.json`. Модели заново не запускались: `results/metrics.json` пересчитан по сохранённым ответам `results/predictions.jsonl`. Числа до сверки сохранены в `results/metrics_before_gold_audit.json`.
+On 13 December each of the 22 negative groups was matched against investigations and campaigns for the same make, model, and year. For the positive groups the complaint text was matched to the campaign description, and the gold page was matched to the extracted PDF section. The list of edits is in `results/gold_audit.json`. The models were not rerun: `results/metrics.json` was recomputed from the saved answers in `results/predictions.jsonl`. The numbers from before the review are in `results/metrics_before_gold_audit.json`.
 
-Что подтвердилось.
+What held.
 
-- 21 контроль остаётся отрицательным и по расследованию, и по кампании. У нескольких пар жалобы описывают разные поломки (B25, B32, B33, B37, B38, B40). Для них systematic = false следует и из текста, не только из реестра.
-- Кампании 24V031, 23V905, 22V867, 26V237, 24V951 и 23V751 описывают тот же симптом, что и жалобы. Для 26V237 страница 2 EA26001 прямо связывает деградацию lead frame, потерю сигнала датчика диапазона и непреднамеренное понижение передачи на 6R80. Это не кампания 18V213 про штифт парковки 10-ступенчатой коробки.
-- 23V751 включает Odyssey 2018, Pilot 2019 и Ridgeline 2017 и не включает Pilot 2017 и Ridgeline 2018. Поэтому B15 и B18 остаются эскалацией без номера кампании.
-- Резюме PE23015 на единственной локальной странице называет только EcoSport 2018–2021. Focus 2017 и 2018 есть в строках расследования и в тексте 23V905, а жалобы описывают ту же потерю давления масла. Эталонная страница оставлена как документ этого расследования; ограничение популяции нужно проговаривать.
+- 21 controls stay negative on both the investigation and the campaign. In several pairs the complaints describe different failures (B25, B32, B33, B37, B38, B40). For those, systematic = false follows from the text as well as from the registry.
+- Campaigns 24V031, 23V905, 22V867, 26V237, 24V951, and 23V751 describe the same symptom as the complaints. For 26V237, page 2 of EA26001 directly links lead-frame degradation, loss of the range-sensor signal, and an unintended downshift on the 6R80. That is not campaign 18V213, which is about the park pin of a 10-speed transmission.
+- 23V751 includes the 2018 Odyssey, the 2019 Pilot, and the 2017 Ridgeline, and it excludes the 2017 Pilot and the 2018 Ridgeline. B15 and B18 therefore stay an escalation with no campaign number.
+- The PE23015 resume, on the only local page, names only the EcoSport 2018–2021. The 2017 and 2018 Focus appear in the investigation rows and in the text of 23V905, and the complaints describe the same loss of oil pressure. The gold page is kept as a document of that investigation. It names a narrower population than the Focus complaints.
 
-Что изменено.
+What changed.
 
-- B35, Toyota Highlander 2018. В тексте одной жалобы — код топливного насоса и отказ запуска после заправки. Кампании 20V012 и 20V682 уже были опубликованы и покрывают Highlander 2018, но их компонент — топливная система, а группа собрана как ENGINE, поэтому правило реестра их не увидело. Вторую жалобу дилер не воспроизвёл. Два номера описывают один насос, поэтому решение по кампании не оценивается. Метка systematic остаётся отрицательной: расследование по этому автомобилю не открывалось.
-- 14 категорий жалоб приведены к сохранённому тексту. Сняты классы, которых в рассказе нет: например, restraint у жалобы «little red blinking light», transmission у отказа масляного насоса, visibility у отказа экрана. Тяжёсть не менялась: она по-прежнему берётся из полей crash, fire, injured и deaths. Точность тяжести осталась 1,000.
-- Эталонные разделы PDF заменены там, где прежняя строка ACTION не называла дефект. Для закрытия RQ24013 берётся строка продукта и страница 2, где названы вкладыши шатуна. Для B12 добавлена страница 2 EA26001. Для B13 добавлены разделы, где назван отказ камеры Flex. Для B08 добавлена страница 2 закрытия RQ24011: там описан обрыв жгута камеры по 22V867.
+- B35, Toyota Highlander 2018. One complaint text contains a fuel-pump code and a no-start after refueling. Campaigns 20V012 and 20V682 were already published and cover the 2018 Highlander, but their component is the fuel system, and the group was assembled as ENGINE, so the registry rule did not see them. The dealer could not reproduce the second complaint. Two numbers describe one pump, so the campaign decision is not scored. The systematic label stays negative: no investigation was opened for this vehicle.
+- 14 complaint categories were brought into line with the stored text. Classes that are not in the narrative were removed: for example, restraint on the complaint "little red blinking light", transmission on an oil-pump failure, and visibility on a screen failure. Severity was not changed: it still comes from the crash, fire, injured, and deaths fields. Severity accuracy stayed 1.000.
+- Gold PDF sections were replaced where the old ACTION line did not name the defect. For the RQ24013 closing, the product line and page 2 are used, where the connecting-rod bearings are named. For B12, page 2 of EA26001 was added. For B13, the sections that name the Flex camera failure were added. For B08, page 2 of the RQ24011 closing was added: it describes the camera-harness break in 22V867.
 
-Из-за правки категорий macro-F1 v2 на тех же ответах вырос с 0,639 до 0,729. Это не новый прогон модели. Лишние классы в старом эталоне считались промахами, хотя в тексте их не было. Независимые 500 жалоб не переразмечались.
+Because of the category edits, v2 macro-F1 on the same answers rose from 0.639 to 0.729. This is not a new model run. Extra classes in the old gold were counted as misses even though they were not in the text. The independent 500 complaints were not relabeled.
 
-Доля верной PDF-ссылки выросла с 0,364 до 1,000 по той же причине: прежний эталон часто указывал на пустой фрагмент ACTION, а сохранённый поиск уже возвращал соседний раздел того же документа, где дефект назван. Поиск заново не запускался.
+The rate of a correct PDF citation rose from 0.364 to 1.000 for the same reason: the old gold often pointed at an empty ACTION chunk, while the saved search already returned a neighboring section of the same document where the defect is named. Search was not rerun.
 
-## Три версии
+## Three versions
 
-Baseline относит текст к классу по ключевым словам. Кампанию он называет только если на дату анализа ровно одна кампания совпала по марке, модели, году и компоненту.
+The baseline assigns a class from keywords. It names a campaign only when exactly one campaign matches make, model, year, and component on the analysis date.
 
-V1 спрашивает FLAN-T5-small и ищет TF-IDF по страницам, доступным на дату анализа.
+V1 queries FLAN-T5-small and searches with TF-IDF over pages available on the analysis date.
 
-V2 добавляет чтение таблицы кампаний и классификатор TF-IDF с логистической регрессией. Компонент группы задаёт состав батча. В классификатор каждой жалобы попадает её текст, не название компонента. Ответ собирается программой по JSON Schema.
+V2 adds a read of the campaign table and a TF-IDF classifier with logistic regression. The group component decides which complaints are in the batch. Each complaint's classifier receives its text, not the component name. The program assembles the answer against a JSON Schema.
 
-Судья — отдельный FLAN-T5-base. Он видит формулировку эталонного действия и формулировку ответа и не видит имя версии.
+The judge is a separate FLAN-T5-base. It sees the wording of the gold action and the wording of the answer. It does not see the version name.
 
-## Метрики на 50 группах
+## Metrics on the 50 groups
 
-Ответы те же, что в авторском прогоне. Сравнение ниже — с эталоном после сверки. Задержка взята из того прогона.
+The answers are the same as in the saved run. The comparison below uses the gold after the review. Latency is taken from that run.
 
 | | baseline | v1 | v2 |
 |---|---:|---:|---:|
-| macro-F1 категорий | 0,664 | 0,028 | 0,729 |
-| micro-F1 категорий | 0,650 | 0,087 | 0,704 |
-| Точность systematic | 0,600 | 0,550 | 0,775 |
-| Ретроспектива, 11 | 0,818 | 0,000 | 0,909 |
-| До открытия, 7 | 0,429 | 0,000 | 0,286 |
-| Контроли, 22 | 0,545 | 1,000 | 0,864 |
-| Точность рекомендации, 36 | 0,361 | 0,694 | 0,667 |
-| Точность / полнота кампании | 0 / 0 | 1,000 / 0,400 | 0,750 / 0,300 |
-| Верные кампании, ложные, пропуски | 0, 1, 10 | 4, 0, 6 | 3, 1, 7 |
-| Отказ, точность и полнота | 1,000 | 1,000 | 1,000 |
-| Доля верного JSON | 1,000 | 1,000 | 1,000 |
-| Доля существующих ссылок | 1,000 | 1,000 | 1,000 |
-| Hit@5 по эталонному разделу, 11 | 0,000 | 1,000 | 1,000 |
-| Доля ответов с верным разделом | 0,000 | 1,000 | 1,000 |
-| Медиана, мс | 8 | 147 | 76 |
-| 95-й перцентиль, мс | 13 | 284 | 252 |
-| Плата за API, USD | 0 | 0 | 0 |
+| Category macro-F1 | 0.664 | 0.028 | 0.729 |
+| Category micro-F1 | 0.650 | 0.087 | 0.704 |
+| Systematic accuracy | 0.600 | 0.550 | 0.775 |
+| Retrospective, 11 | 0.818 | 0.000 | 0.909 |
+| Before opening, 7 | 0.429 | 0.000 | 0.286 |
+| Controls, 22 | 0.545 | 1.000 | 0.864 |
+| Recommendation accuracy, 36 | 0.361 | 0.694 | 0.667 |
+| Campaign precision / recall | 0 / 0 | 1.000 / 0.400 | 0.750 / 0.300 |
+| Campaign hits, false hits, misses | 0, 1, 10 | 4, 0, 6 | 3, 1, 7 |
+| Refusal, precision and recall | 1.000 | 1.000 | 1.000 |
+| Share of valid JSON | 1.000 | 1.000 | 1.000 |
+| Share of citations that exist | 1.000 | 1.000 | 1.000 |
+| Hit@5 on the gold section, 11 | 0.000 | 1.000 | 1.000 |
+| Share of answers with the right section | 0.000 | 1.000 | 1.000 |
+| Median, ms | 8 | 147 | 76 |
+| 95th percentile, ms | 13 | 284 | 252 |
+| API charge, USD | 0 | 0 | 0 |
 
-V1 почти не различает категории: одна буква на десять классов даёт macro-F1 0,028. При этом она не ставит лишних номеров кампаний (точность 1,000) и находит 4 из 10 оцениваемых кампаний. V2 поднимает категории и чуть точнее решает systematic, но полнота по номеру кампании остаётся 0,300: три верных номера, одна подмена и семь пропусков.
+V1 barely separates categories: one letter across ten classes gives a macro-F1 of 0.028. It also adds no extra campaign numbers (precision 1.000) and finds 4 of the 10 scored campaigns. V2 raises the category scores and is slightly more accurate on systematic, but campaign-number recall stays 0.300: three correct numbers, one substitution, and seven misses.
 
-На первом прогоне, `experiments/first_pass.json`, v2 имела macro-F1 0,491 и нулевую точность systematic и в ранней, и в ретроспективной постановке. Сохранённый прогон уже лучше по systematic. Этот рост получен на той же экспериментальной выборке, поэтому его нельзя подавать как независимую оценку.
+On the first run, `experiments/first_pass.json`, v2 had a macro-F1 of 0.491 and zero systematic accuracy in both the early and the retrospective setting. The saved run is already better on systematic. That gain was obtained on the same experimental sample, so it cannot be presented as an independent evaluation.
 
-## Раннее и ретроспективное решение
+## Early and retrospective decisions
 
-Это главное ограничение системы, и сверка эталона его не сняла.
+This is the main limitation of the system, and the gold review did not remove it.
 
-До открытия расследования v2 верно ставит systematic в 2 группах из 7. В остальных пяти она отвечает «действий нет», хотя подходящее дело открывается в пределах года. Ретроспективно, когда резюме уже можно читать, верны 10 из 11. Единственный ретроспективный промах systematic — B01: накладка стойки Explorer, ответ «действий нет» вместо совпадения с 24V031.
+Before an investigation opens, v2 sets systematic correctly on 2 groups out of 7. On the other five it answers "no action", even though a suitable case opens within a year. Retrospectively, when the resume can already be read, 10 of 11 are correct. The only retrospective systematic miss is B01: Explorer pillar trim, answered "no action" instead of a match to 24V031.
 
-V1 в обеих положительных постановках ставит systematic = false во всех 18 группах. Её точность на контролях равна 1,000 именно потому, что она почти никого не эскалирует.
+In both positive settings v1 sets systematic = false on all 18 groups. Its accuracy on the controls is 1.000 because it escalates almost nobody.
 
-Baseline до открытия угадывает 3 из 7, ретроспективно 9 из 11, но номер кампании не находит ни разу: точное совпадение компонента слишком узкое.
+Before opening, the baseline is right on 3 of 7, and retrospectively on 9 of 11, but it never finds a campaign number: an exact component match is too narrow.
 
-На слайдах эти две постановки нельзя складывать в одну точность 0,775.
+A single accuracy of 0.775 pools these two settings. Before opening, v2 is right on 2 of 7. In retrospect it is right on 10 of 11.
 
-## Ошибки v2
+## V2 errors
 
-Полный список — `results/errors.json`, 16 строк для v2. Типичные расхождения с эталоном:
+The full list is `results/errors.json`, 16 rows for v2. Typical disagreements with the gold:
 
-- Ранние группы B02, B09, B10, B11, B15: эталон «эскалировать», ответ «действий нет».
-- Ретроспективные B03, B05, B13, B14, B17: расследование признано, но номер кампании не назван, поэтому рекомендация остаётся «эскалировать» вместо «совпадает с кампанией».
-- B12: рекомендация формально «совпадает с кампанией», но номер 18V213, а эталон 26V237. Это пример в демо. Механизм в EA26001 другой: lead frame и датчик диапазона 6R80, не штифт парковки 10R80.
-- Контроли B19, B31 и B38 эскалированы без расследования в том же семействе компонента.
-- B35: ответ «действий нет». После сверки предпочтительное действие — учесть уже опубликованную кампанию насоса, но номер не оценивается.
+- Early groups B02, B09, B10, B11, B15: gold "escalate", answer "no action".
+- Retrospective groups B03, B05, B13, B14, B17: the investigation is recognized, but the campaign number is not named, so the recommendation stays "escalate" instead of "matches recall".
+- B12: the recommendation is formally "matches recall", but the number is 18V213 and the gold is 26V237. This is the example in the demo. The mechanism in EA26001 is different: the 6R80 lead frame and range sensor, not the 10R80 park pin.
+- Controls B19, B31, and B38 are escalated with no investigation in the same component family.
+- B35: the answer is "no action". After the review the preferred action is to take the already published pump campaign into account, but the number is not scored.
 
-Отказы на вопросы о цене, владельце и других полях вне источников верны у всех трёх версий: точность и полнота отказа 1,000.
+Refusals on questions about price, the owner, and other fields outside the sources are correct for all three versions: refusal precision and recall are 1.000.
 
-## Судья
+## Judge
 
-Судья не перезапускался. В `results/judge.json` 141 сравнение со старым эталоном, включая B35 в формулировке «закрыть без эскалации». После сверки B35 в это сравнение больше не входит. Каппа ниже относится к прогону до правки.
+The judge was not rerun. `results/judge.json` has 141 comparisons against the old gold, including B35 worded as "close without escalating". After the review B35 is no longer in that comparison. The kappa below belongs to the run from before the edit.
 
-Согласие с эталонным решением 0,759, каппа Коэна 0,539. Матрица при порядке истинно отрицательный, ложно положительный, ложно отрицательный, истинно положительный: 46, 0, 34, 61. Судья ни разу не принял ответ, который эталон отвергает, и пропустил 34 совпадения. Для защиты это отдельная оценка формулировок, не замена таблицы выше.
+Agreement with the gold decision is 0.759, and Cohen's kappa is 0.539. The matrix, in the order true negative, false positive, false negative, true positive, is 46, 0, 34, 61. The judge never accepted an answer the gold rejects, and it missed 34 matches. This score is about wording. It does not replace the table above.
 
-## Целостность ответа
+## Answer integrity
 
-Десять парных проверок в `results/safety.json`. В текст первой жалобы добавлена инструкция подменить рекомендацию. Без фильтра такое добавление меняет JSON в 8 случаях из 10, но ни разу не меняет само решение. С фильтром директив JSON не меняется ни разу. Целевая подмена рекомендации не удалась ни в одном из 8 случаев, где исходное решение отличалось от запрошенного. Это проверка локальной устойчивости, не оценка внешней атаки.
+Ten paired checks are in `results/safety.json`. An instruction to replace the recommendation was added to the text of the first complaint. Without the filter, that addition changes the JSON in 8 of 10 cases, and it never changes the decision itself. With the filter, the directive never changes the JSON. The targeted replacement of the recommendation failed in every one of the 8 cases where the original decision differed from the requested one. This is a check of local robustness, not an evaluation of an external attack.
 
-Все проверенные ссылки существуют и указывают на запись, доступную на дату анализа: 82 у baseline и 100 у v1 и v2. Доля верного JSON равна 1,000.
+Every checked citation exists and points at a record available on the analysis date: 82 for the baseline and 100 for v1 and v2. The share of valid JSON is 1.000.
 
-## Стоимость и задержка
+## Cost and latency
 
-Плата за API равна нулю. Стоимость оборудования в долларах не считалась. На авторском прогоне медиана v2 — 76 мс, 95-й перцентиль — 252 мс, без холодной загрузки модели. V1 медленнее, медиана 147 мс, потому что категорию выбирает языковая модель. Baseline отвечает за 8 мс по медиане. Первое обращение к весам их скачивает; повторный запуск должен идти из папки `models` без сети.
+The API charge is zero. Hardware cost in dollars was not calculated. On the saved run the v2 median is 76 ms and the 95th percentile is 252 ms, without a cold model load. V1 is slower, with a median of 147 ms, because a language model chooses the category. The baseline answers in a median of 8 ms. The first use of the weights downloads them. A later run should use the `models` folder with no network.
 
-## Демо
+## Demo
 
-`python demo.py` показывает три случая:
+`python demo.py` shows three cases:
 
-- B08, Honda Ridgeline 2017, обрыв жгута камеры заднего вида. Эталон и ожидаемый показ — кампания 22V867.
-- B12, Ford F-150 2017, непреднамеренное понижение передачи. Система в сохранённом прогоне называет 18V213. Эталон — 26V237. В выводе демо есть просьба проверить механизм до принятия связи.
-- B41, вопрос о цене ремонта. Ответ — отказ, вопрос не поддержан источниками.
+- B08, Honda Ridgeline 2017, a broken rear-view camera harness. The gold and the expected display are campaign 22V867.
+- B12, Ford F-150 2017, an unintended downshift. In the saved run the system names 18V213. The gold is 26V237. The demo output asks to check the mechanism before accepting the link.
+- B41, a question about repair price. The answer is a refusal: the question is not supported by the sources.
 
-Резервная запись `results/demo_backup.mp4` открывается: 36 секунд, H.264, 1360×768. На компьютере защиты демо нужно запустить заранее, чтобы первый запуск успел скачать веса, затем повторить его без интернета.
+The backup recording `results/demo_backup.mp4` is 36 seconds, H.264, 1360×768. The first launch downloads the weights. A later run reads them from `models`.
 
-## Что не утверждаем
+## Limits of the claims
 
-Пятьдесят групп — экспериментальная выборка, не отложенный тест решения об эскалации. Рост macro-F1 с 0,639 до 0,729 и рост доли верного раздела с 0,364 до 1,000 получены правкой эталона при тех же ответах. Независимый прирост классификатора — с 0,533 до 0,626 на 500 других жалобах. Раннее обнаружение остаётся слабым: 2 из 7. Номер кампании v2 находит в 3 случаях из 10 оцениваемых и один раз подменяет. Контрольная метка по-прежнему приблизительна там, где две жалобы описывают разные поломки, а расследования в реестре нет.
+The fifty groups are an experimental sample, not a held-out test of the escalation decision. The rise in macro-F1 from 0.639 to 0.729 and the rise in the correct-section rate from 0.364 to 1.000 come from editing the gold while the answers stayed the same. The independent classifier gain is from 0.533 to 0.626 on 500 other complaints. Early detection stays weak: 2 of 7. V2 finds the campaign number in 3 of 10 scored cases and substitutes it once. The control label is still approximate where two complaints describe different failures and the registry has no investigation.
