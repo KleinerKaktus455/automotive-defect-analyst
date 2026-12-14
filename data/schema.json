@@ -1,0 +1,122 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "status": {
+   "enum": [
+    "answered",
+    "refused"
+   ]
+  },
+  "reason": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "complaints": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "odi_id": {
+      "type": "string",
+      "pattern": "^[0-9]+$"
+     },
+     "defect_category": {
+      "type": "array",
+      "items": {
+       "enum": [
+        "brakes",
+        "engine",
+        "transmission",
+        "visibility",
+        "body",
+        "electrical",
+        "steering",
+        "restraint",
+        "fuel",
+        "other"
+       ]
+      },
+      "minItems": 1,
+      "uniqueItems": true
+     },
+     "severity": {
+      "enum": [
+       "fatal",
+       "injury",
+       "crash_or_fire",
+       "no_reported_harm",
+       "unknown"
+      ]
+     }
+    },
+    "required": [
+     "odi_id",
+     "defect_category",
+     "severity"
+    ]
+   }
+  },
+  "systematic_flag": {
+   "type": [
+    "boolean",
+    "null"
+   ]
+  },
+  "matched_recall_id": {
+   "type": [
+    "string",
+    "null"
+   ],
+   "pattern": "^[0-9]{2}V[0-9]{6}$"
+  },
+  "recommendation": {
+   "enum": [
+    "matches recall",
+    "escalate",
+    "no action",
+    null
+   ]
+  },
+  "citations": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "type": {
+      "enum": [
+       "investigation",
+       "complaint",
+       "recall"
+      ]
+     },
+     "id": {
+      "type": "string"
+     },
+     "url": {
+      "type": "string",
+      "pattern": "^https://"
+     }
+    },
+    "required": [
+     "type",
+     "id",
+     "url"
+    ]
+   }
+  }
+ },
+ "required": [
+  "status",
+  "reason",
+  "complaints",
+  "systematic_flag",
+  "matched_recall_id",
+  "recommendation",
+  "citations"
+ ]
+}

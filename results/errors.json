@@ -1,0 +1,524 @@
+[
+ {
+  "id": "B01",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": "24V031000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B02",
+  "version": "baseline",
+  "expected": "escalate",
+  "actual": "matches recall",
+  "expected_recall": null,
+  "actual_recall": "21V316000",
+  "kind": "early"
+ },
+ {
+  "id": "B03",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V905000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B05",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V905000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B06",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V905000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B07",
+  "version": "baseline",
+  "expected": "escalate",
+  "actual": "matches recall",
+  "expected_recall": null,
+  "actual_recall": "20V469000",
+  "kind": "early"
+ },
+ {
+  "id": "B08",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "22V867000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B10",
+  "version": "baseline",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B11",
+  "version": "baseline",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B12",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "26V237000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B13",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "24V951000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B14",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V751000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B15",
+  "version": "baseline",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B16",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V751000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B17",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V751000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B18",
+  "version": "baseline",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B20",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B21",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B23",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B26",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B27",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B30",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B31",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B34",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B35",
+  "version": "baseline",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B36",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B37",
+  "version": "baseline",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B01",
+  "version": "v1",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": "24V031000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B02",
+  "version": "v1",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B03",
+  "version": "v1",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": "23V905000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B04",
+  "version": "v1",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B05",
+  "version": "v1",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": "23V905000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B06",
+  "version": "v1",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": "23V905000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B07",
+  "version": "v1",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B08",
+  "version": "v1",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": "22V867000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B09",
+  "version": "v1",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B10",
+  "version": "v1",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B11",
+  "version": "v1",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B12",
+  "version": "v1",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": "26V237000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B15",
+  "version": "v1",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B18",
+  "version": "v1",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B35",
+  "version": "v1",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B01",
+  "version": "v2",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": "24V031000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B02",
+  "version": "v2",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B03",
+  "version": "v2",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V905000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B05",
+  "version": "v2",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V905000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B09",
+  "version": "v2",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B10",
+  "version": "v2",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B11",
+  "version": "v2",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B12",
+  "version": "v2",
+  "expected": "matches recall",
+  "actual": "matches recall",
+  "expected_recall": "26V237000",
+  "actual_recall": "18V213000",
+  "kind": "retrospective"
+ },
+ {
+  "id": "B13",
+  "version": "v2",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "24V951000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B14",
+  "version": "v2",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V751000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B15",
+  "version": "v2",
+  "expected": "escalate",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "early"
+ },
+ {
+  "id": "B17",
+  "version": "v2",
+  "expected": "matches recall",
+  "actual": "escalate",
+  "expected_recall": "23V751000",
+  "actual_recall": null,
+  "kind": "retrospective"
+ },
+ {
+  "id": "B19",
+  "version": "v2",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B31",
+  "version": "v2",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B35",
+  "version": "v2",
+  "expected": "matches recall",
+  "actual": "no action",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ },
+ {
+  "id": "B38",
+  "version": "v2",
+  "expected": "no action",
+  "actual": "escalate",
+  "expected_recall": null,
+  "actual_recall": null,
+  "kind": "control"
+ }
+]

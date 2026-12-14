@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Automotive Defect Analyst</title>
+<style>
+  :root {
+    --ink: #1c1915;
+    --muted: #5c564c;
+    --line: #e4ddd2;
+    --paper: #f6f3ee;
+    --card: #fffdf9;
+    --accent: #8c3a2f;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #2a2622; color: var(--ink); font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif; }
+  .deck { height: 100%; }
+  .slide {
+    display: none;
+    height: 100%;
+    padding: 48px 64px 72px;
+    background: var(--paper);
+    overflow: auto;
+  }
+  .slide.active { display: block; }
+  h1 { font-size: 46px; line-height: 1.05; font-weight: 600; margin: 0 0 16px; letter-spacing: -0.03em; }
+  h2 { font-size: 32px; font-weight: 600; margin: 0 0 18px; letter-spacing: -0.02em; }
+  p, li { font-size: 22px; line-height: 1.35; }
+  .muted { color: var(--muted); font-size: 18px; }
+  .kicker { color: var(--accent); font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 14px; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 18px; }
+  .big { font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 64px; line-height: 1; font-weight: 600; letter-spacing: -0.04em; margin: 8px 0; }
+  .sub { font-size: 22px; color: var(--muted); margin-top: 0; }
+  table { width: 100%; border-collapse: collapse; font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 18px; background: var(--card); }
+  th, td { text-align: right; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+  th:first-child, td:first-child { text-align: left; }
+  th { font-weight: 600; color: var(--muted); font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-top: 24px; }
+  .card { background: var(--card); border: 1px solid var(--line); padding: 18px 20px; }
+  .card b { display: block; font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 15px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; }
+  ul { margin: 8px 0 0; padding-left: 1.1em; }
+  li { margin: 8px 0; }
+  .nav { position: fixed; right: 24px; bottom: 18px; font-family: "Avenir Next", "Segoe UI", sans-serif; font-size: 14px; color: var(--muted); }
+  .bar { position: fixed; left: 0; bottom: 0; height: 4px; background: var(--accent); }
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+
+<section class="slide active">
+  <div class="kicker">Defense · 16 December 2026</div>
+  <h1>Automotive Defect Analyst</h1>
+  <p>A batch of NHTSA complaints becomes a checkable JSON record. A person decides whether to escalate. No paid API.</p>
+  <p class="muted">Ford, Honda, and Toyota, model years 2017–2019. Complaints received in 2020–2024. A campaign match at model and year does not put a specific VIN in scope.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">Lead with this result</div>
+  <p class="sub">500 other complaints, held out from classifier tuning</p>
+  <div class="big">0.533 → 0.626</div>
+  <p>Category macro-F1: keywords, then TF-IDF plus logistic regression.</p>
+  <p class="muted">Categories only. Escalation and the PDF page are not scored here. The 50 groups below were used while the system was revised.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">Two settings, reported separately</div>
+  <div class="grid">
+    <div class="card"><b>Before opening · 7</b>The decision is due before the investigation summary exists. V2 is right on 2 of 7.</div>
+    <div class="card"><b>Retrospective · 11</b>The document is already available on the analysis date. V2 is right on 10 of 11.</div>
+    <div class="card"><b>Controls · 22</b>No investigation in the same component family. The label is approximate. V2 is right on 19 of 22.</div>
+  </div>
+  <p>Ten further questions sit outside the sources. All three versions refuse them with precision and recall of 1.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">Gold review · 13 December</div>
+  <ul>
+    <li>21 of 22 controls hold: no matching investigation, and no campaign for the described symptom.</li>
+    <li>B35, 2018 Highlander: the fuel pump is already in 20V012 and 20V682, but the batch was built as engine. The campaign id is unscored. Systematic stays negative.</li>
+    <li>26V237 is the 6R80 lead frame and range sensor. 18V213 is the park-pin campaign.</li>
+    <li>14 category labels now follow the complaint text. Severity still comes from the registry fields.</li>
+  </ul>
+  <p class="muted">Model answers were not rerun. Higher rates on the 50 groups come from the corrected reference.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">Three versions, same inputs</div>
+  <table>
+    <thead><tr><th></th><th>Baseline</th><th>V1</th><th>V2</th></tr></thead>
+    <tbody>
+      <tr><td>Category macro-F1</td><td>0.664</td><td>0.028</td><td>0.729</td></tr>
+      <tr><td>Systematic</td><td>0.600</td><td>0.550</td><td>0.775</td></tr>
+      <tr><td>Recommendation, 36 groups</td><td>0.361</td><td>0.694</td><td>0.667</td></tr>
+      <tr><td>Campaign recall</td><td>0</td><td>0.400</td><td>0.300</td></tr>
+      <tr><td>Median latency</td><td>8 ms</td><td>147 ms</td><td>76 ms</td></tr>
+      <tr><td>API</td><td>0 USD</td><td>0 USD</td><td>0 USD</td></tr>
+    </tbody>
+  </table>
+  <p class="muted">Before the gold review, v2 macro-F1 was 0.639. Early detection stays 2 of 7. Retrospective stays 10 of 11.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">Where the versions differ</div>
+  <ul>
+    <li>V1 picks one letter out of ten classes. Categories barely separate. It adds no extra campaign ids: precision 1, recall 0.40.</li>
+    <li>V2 reads the campaign table and a classifier. Categories and the systematic flag improve. The campaign id is found in 3 of 10 scored cases and substituted once.</li>
+    <li>Baseline requires an exact component match and finds none of the scored campaigns.</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="kicker">The limit that remains</div>
+  <h2>Before a case opens, v2 usually stays quiet</h2>
+  <p>On five of the seven early groups, v2 answers “no action” even though a matching investigation opens within a year. Once the summary can be read, the systematic miss is one group: B01, Explorer pillar trim, campaign 24V031.</p>
+  <p class="muted">Pooled accuracy of 0.775 hides that split. State 2 of 7 and 10 of 11 separately.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">Demo, three outcomes</div>
+  <div class="grid">
+    <div class="card"><b>Correct link</b>B08, 2017 Ridgeline. Tailgate camera harness. Campaign 22V867.</div>
+    <div class="card"><b>Wrong campaign</b>B12, 2017 F-150. The answer is 18V213. The reference is 26V237. Page 2 of EA26001 states the other mechanism.</div>
+    <div class="card"><b>Refusal</b>B41. A question about repair price. The sources do not support an answer.</div>
+  </div>
+  <p class="muted">Backup video results/demo_backup.mp4 is 36 seconds of a real run. The first live launch downloads the weights.</p>
+</section>
+
+<section class="slide">
+  <div class="kicker">Citations, judge, integrity</div>
+  <ul>
+    <li>Every checked citation exists and was available on the analysis date. Every answer is valid JSON.</li>
+    <li>After the section review, the saved v2 search hits the reference section on all 11 queries. The earlier rate of 0.36 pointed at an empty ACTION fragment.</li>
+    <li>Judge, from the run before the gold edit: agreement 0.76, kappa 0.54. No false accepts. 34 true matches missed.</li>
+    <li>An instruction buried in a complaint never changes the decision. With the filter, the JSON is unchanged on 10 of 10. Without it, the JSON changes on 8 of 10 and the decision never does.</li>
+  </ul>
+</section>
+
+<section class="slide">
+  <div class="kicker">Claims we keep narrow</div>
+  <ul>
+    <li>The 50 groups are the development set for escalation, not a held-out test.</li>
+    <li>The F1 rise on those groups after 13 December is a label correction. The model was not rerun.</li>
+    <li>The held-out classifier gain is categories only: 0.533 to 0.626.</li>
+    <li>Early detection is weak. A campaign id is uncommon. A control with no investigation stays approximate when the two complaints describe different failures.</li>
+  </ul>
+  <p class="muted">Write-up: REPORT.md. Code freeze is 15 December.</p>
+</section>
+
+</div>
+<div class="bar" id="bar"></div>
+<div class="nav" id="nav"></div>
+<script>
+const slides = [...document.querySelectorAll(".slide")];
+let i = 0;
+function show(n) {
+  i = Math.max(0, Math.min(slides.length - 1, n));
+  slides.forEach((s, k) => s.classList.toggle("active", k === i));
+  document.getElementById("nav").textContent = (i + 1) + " / " + slides.length;
+  document.getElementById("bar").style.width = ((i + 1) / slides.length * 100) + "%";
+}
+document.addEventListener("keydown", (e) => {
+  if (["ArrowRight", "PageDown", " "].includes(e.key)) { show(i + 1); e.preventDefault(); }
+  if (["ArrowLeft", "PageUp", "Backspace"].includes(e.key)) { show(i - 1); e.preventDefault(); }
+});
+show(0);
+</script>
+</body>
+</html>

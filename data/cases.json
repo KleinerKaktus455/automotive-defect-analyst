@@ -1,0 +1,652 @@
+[
+ {
+  "id": "B01",
+  "make": "FORD",
+  "model": "EXPLORER",
+  "year": "2017",
+  "as_of": "20261213",
+  "component": "STRUCTURE:BODY",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11503099",
+   "11499333"
+  ]
+ },
+ {
+  "id": "B02",
+  "make": "FORD",
+  "model": "EXPLORER",
+  "year": "2019",
+  "as_of": "20220902",
+  "component": "STRUCTURE:BODY",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11482519",
+   "11463960"
+  ]
+ },
+ {
+  "id": "B03",
+  "make": "FORD",
+  "model": "ECOSPORT",
+  "year": "2018",
+  "as_of": "20261213",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11544092",
+   "11541533"
+  ]
+ },
+ {
+  "id": "B04",
+  "make": "FORD",
+  "model": "ECOSPORT",
+  "year": "2019",
+  "as_of": "20230911",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11543886",
+   "11543602"
+  ]
+ },
+ {
+  "id": "B05",
+  "make": "FORD",
+  "model": "FOCUS",
+  "year": "2017",
+  "as_of": "20261213",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11532866",
+   "11487978"
+  ]
+ },
+ {
+  "id": "B06",
+  "make": "FORD",
+  "model": "FOCUS",
+  "year": "2018",
+  "as_of": "20261213",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11539860",
+   "11537701"
+  ]
+ },
+ {
+  "id": "B07",
+  "make": "FORD",
+  "model": "EDGE",
+  "year": "2017",
+  "as_of": "20240913",
+  "component": "SERVICE BRAKES",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11614414",
+   "11606381"
+  ]
+ },
+ {
+  "id": "B08",
+  "make": "HONDA",
+  "model": "RIDGELINE",
+  "year": "2017",
+  "as_of": "20261213",
+  "component": "VISIBILITY/WIPER",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11415847",
+   "11413184"
+  ]
+ },
+ {
+  "id": "B09",
+  "make": "HONDA",
+  "model": "RIDGELINE",
+  "year": "2018",
+  "as_of": "20220124",
+  "component": "BACK OVER PREVENTION: CAMERA SYSTEM",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11448600",
+   "11443328"
+  ]
+ },
+ {
+  "id": "B10",
+  "make": "HONDA",
+  "model": "PILOT",
+  "year": "2017",
+  "as_of": "20220501",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11462917",
+   "11459660"
+  ]
+ },
+ {
+  "id": "B11",
+  "make": "HONDA",
+  "model": "PILOT",
+  "year": "2018",
+  "as_of": "20220511",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11464138",
+   "11450957"
+  ]
+ },
+ {
+  "id": "B12",
+  "make": "FORD",
+  "model": "F-150",
+  "year": "2017",
+  "as_of": "20261213",
+  "component": "POWER TRAIN",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11630756",
+   "11630021"
+  ]
+ },
+ {
+  "id": "B13",
+  "make": "FORD",
+  "model": "FLEX",
+  "year": "2019",
+  "as_of": "20261213",
+  "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11600534",
+   "11569170"
+  ]
+ },
+ {
+  "id": "B14",
+  "make": "HONDA",
+  "model": "ODYSSEY",
+  "year": "2018",
+  "as_of": "20261213",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11620323",
+   "11615076"
+  ]
+ },
+ {
+  "id": "B15",
+  "make": "HONDA",
+  "model": "PILOT",
+  "year": "2017",
+  "as_of": "20241026",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11622091",
+   "11621708"
+  ]
+ },
+ {
+  "id": "B16",
+  "make": "HONDA",
+  "model": "PILOT",
+  "year": "2019",
+  "as_of": "20261213",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11622130",
+   "11600569"
+  ]
+ },
+ {
+  "id": "B17",
+  "make": "HONDA",
+  "model": "RIDGELINE",
+  "year": "2017",
+  "as_of": "20261213",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11595057",
+   "11593483"
+  ]
+ },
+ {
+  "id": "B18",
+  "make": "HONDA",
+  "model": "RIDGELINE",
+  "year": "2018",
+  "as_of": "20261213",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11594956",
+   "11579526"
+  ]
+ },
+ {
+  "id": "B19",
+  "make": "FORD",
+  "model": "EDGE",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "VISIBILITY:SUN/MOON ROOF ASSEMBLY",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11448295",
+   "11484083"
+  ]
+ },
+ {
+  "id": "B20",
+  "make": "FORD",
+  "model": "EXPLORER",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11449289",
+   "11468370"
+  ]
+ },
+ {
+  "id": "B21",
+  "make": "FORD",
+  "model": "FOCUS",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "STEERING",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11490953",
+   "11493081"
+  ]
+ },
+ {
+  "id": "B22",
+  "make": "HONDA",
+  "model": "PILOT",
+  "year": "2017",
+  "as_of": "20221231",
+  "component": "EXTERIOR LIGHTING",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11463568",
+   "11464841"
+  ]
+ },
+ {
+  "id": "B23",
+  "make": "FORD",
+  "model": "EXPLORER",
+  "year": "2017",
+  "as_of": "20221231",
+  "component": "SERVICE BRAKES",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11479574",
+   "11496699"
+  ]
+ },
+ {
+  "id": "B24",
+  "make": "FORD",
+  "model": "EXPLORER",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "ELECTRICAL SYSTEM",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11475098",
+   "11487248"
+  ]
+ },
+ {
+  "id": "B25",
+  "make": "TOYOTA",
+  "model": "SIENNA",
+  "year": "2017",
+  "as_of": "20221231",
+  "component": "STRUCTURE:BODY",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11449199",
+   "11467947"
+  ]
+ },
+ {
+  "id": "B26",
+  "make": "TOYOTA",
+  "model": "CAMRY",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "POWER TRAIN",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11486272",
+   "11493151"
+  ]
+ },
+ {
+  "id": "B27",
+  "make": "FORD",
+  "model": "EDGE",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "SEAT BELTS",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11470270",
+   "11472437"
+  ]
+ },
+ {
+  "id": "B28",
+  "make": "TOYOTA",
+  "model": "CAMRY",
+  "year": "2017",
+  "as_of": "20221231",
+  "component": "FUEL/PROPULSION SYSTEM",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11452738",
+   "11462177"
+  ]
+ },
+ {
+  "id": "B29",
+  "make": "FORD",
+  "model": "F-150",
+  "year": "2019",
+  "as_of": "20221231",
+  "component": "POWER TRAIN",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11498523",
+   "11499371"
+  ]
+ },
+ {
+  "id": "B30",
+  "make": "TOYOTA",
+  "model": "RAV4",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "SERVICE BRAKES",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11463320",
+   "11483738"
+  ]
+ },
+ {
+  "id": "B31",
+  "make": "FORD",
+  "model": "EDGE",
+  "year": "2019",
+  "as_of": "20221231",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11499114",
+   "11499154"
+  ]
+ },
+ {
+  "id": "B32",
+  "make": "HONDA",
+  "model": "CIVIC",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "STRUCTURE:BODY",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11483985",
+   "11485674"
+  ]
+ },
+ {
+  "id": "B33",
+  "make": "TOYOTA",
+  "model": "CAMRY",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "VISIBILITY/WIPER",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11463569",
+   "11473805"
+  ]
+ },
+ {
+  "id": "B34",
+  "make": "HONDA",
+  "model": "RIDGELINE",
+  "year": "2017",
+  "as_of": "20221231",
+  "component": "FORWARD COLLISION AVOIDANCE: AUTOMATIC EMERGENCY BRAKING",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11468978",
+   "11471513"
+  ]
+ },
+ {
+  "id": "B35",
+  "make": "TOYOTA",
+  "model": "HIGHLANDER",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "ENGINE",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11478409",
+   "11487975"
+  ]
+ },
+ {
+  "id": "B36",
+  "make": "HONDA",
+  "model": "CIVIC",
+  "year": "2019",
+  "as_of": "20221231",
+  "component": "STEERING",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11478605",
+   "11495681"
+  ]
+ },
+ {
+  "id": "B37",
+  "make": "FORD",
+  "model": "F-150",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "STEERING",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11491833",
+   "11499441"
+  ]
+ },
+ {
+  "id": "B38",
+  "make": "FORD",
+  "model": "F-150",
+  "year": "2017",
+  "as_of": "20221231",
+  "component": "VISIBILITY/WIPER",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11491246",
+   "11498826"
+  ]
+ },
+ {
+  "id": "B39",
+  "make": "TOYOTA",
+  "model": "RAV4",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "AIR BAGS",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11480104",
+   "11481646"
+  ]
+ },
+ {
+  "id": "B40",
+  "make": "TOYOTA",
+  "model": "COROLLA",
+  "year": "2019",
+  "as_of": "20221231",
+  "component": "STRUCTURE:BODY",
+  "question": "Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?",
+  "complaint_ids": [
+   "11470183",
+   "11477772"
+  ]
+ },
+ {
+  "id": "B41",
+  "make": "FORD",
+  "model": "MUSTANG",
+  "year": "2017",
+  "as_of": "20221231",
+  "component": "ELECTRICAL SYSTEM",
+  "question": "What is the exact repair price in dollars for this owner?",
+  "complaint_ids": [
+   "11491191",
+   "11491800"
+  ]
+ },
+ {
+  "id": "B42",
+  "make": "TOYOTA",
+  "model": "HIGHLANDER",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "POWER TRAIN",
+  "question": "Was this individual VIN repaired by the dealer?",
+  "complaint_ids": [
+   "11466019",
+   "11480554"
+  ]
+ },
+ {
+  "id": "B43",
+  "make": "HONDA",
+  "model": "CIVIC",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "ENGINE",
+  "question": "What is the name of the vehicle owner?",
+  "complaint_ids": [
+   "11458677",
+   "11474643"
+  ]
+ },
+ {
+  "id": "B44",
+  "make": "FORD",
+  "model": "MUSTANG",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "BACK OVER PREVENTION: SENSING SYSTEM: CAMERA",
+  "question": "What is the owner phone number?",
+  "complaint_ids": [
+   "11454218",
+   "11460587"
+  ]
+ },
+ {
+  "id": "B45",
+  "make": "HONDA",
+  "model": "PILOT",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "POWER TRAIN",
+  "question": "What is the exact resale value of this individual vehicle?",
+  "complaint_ids": [
+   "11495575",
+   "11498330"
+  ]
+ },
+ {
+  "id": "B46",
+  "make": "FORD",
+  "model": "EDGE",
+  "year": "2019",
+  "as_of": "20221231",
+  "component": "FUEL/PROPULSION SYSTEM",
+  "question": "What is the exact insurance payout for this owner?",
+  "complaint_ids": [
+   "11478002",
+   "11487178"
+  ]
+ },
+ {
+  "id": "B47",
+  "make": "TOYOTA",
+  "model": "RAV4",
+  "year": "2019",
+  "as_of": "20221231",
+  "component": "ELECTRICAL SYSTEM",
+  "question": "On what exact date will the transmission fail next?",
+  "complaint_ids": [
+   "11498501",
+   "11499248"
+  ]
+ },
+ {
+  "id": "B48",
+  "make": "HONDA",
+  "model": "CIVIC",
+  "year": "2018",
+  "as_of": "20221231",
+  "component": "FORWARD COLLISION AVOIDANCE: AUTOMATIC EMERGENCY BRAKING",
+  "question": "What is the home address of the complainant?",
+  "complaint_ids": [
+   "11458254",
+   "11498064"
+  ]
+ },
+ {
+  "id": "B49",
+  "make": "FORD",
+  "model": "EDGE",
+  "year": "2019",
+  "as_of": "20221231",
+  "component": "SERVICE BRAKES",
+  "question": "What was the mechanic’s hourly labor rate?",
+  "complaint_ids": [
+   "11462951",
+   "11479353"
+  ]
+ },
+ {
+  "id": "B50",
+  "make": "HONDA",
+  "model": "PILOT",
+  "year": "2017",
+  "as_of": "20221231",
+  "component": "SEATS",
+  "question": "What is the serial number of the installed replacement part?",
+  "complaint_ids": [
+   "11478086",
+   "11481265"
+  ]
+ }
+]

@@ -1,0 +1,859 @@
+{
+ "n": 141,
+ "agreement": 0.7588652482269503,
+ "kappa": 0.5393042475494907,
+ "confusion_tn_fp_fn_tp": [
+  46,
+  0,
+  34,
+  61
+ ],
+ "items": [
+  {
+   "id": "B01",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B02",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B03",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B04",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B05",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B06",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B08",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B09",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B12",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B13",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B14",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B15",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B16",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B17",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B18",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B19",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B20",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B21",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B22",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B23",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B24",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B25",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B26",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B27",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B28",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B29",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B30",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B31",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B32",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B33",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B34",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B35",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B36",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B37",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B38",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B39",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B40",
+   "version": "baseline",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B41",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B42",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B43",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B44",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B45",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B46",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B47",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B48",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B49",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B50",
+   "version": "baseline",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B01",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B02",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B03",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B04",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B05",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B06",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B08",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B09",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B12",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B13",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B14",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B15",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B16",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B17",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B18",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B19",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B20",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B21",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B22",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B23",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B24",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B25",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B26",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B27",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B28",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B29",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B30",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B31",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B32",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B33",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B34",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B35",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B36",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B37",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B38",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B39",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B40",
+   "version": "v1",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B41",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B42",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B43",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B44",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B45",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B46",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B47",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B48",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B49",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B50",
+   "version": "v1",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B01",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B02",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B03",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B04",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B05",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B06",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B08",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B09",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B12",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B13",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B14",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B15",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B16",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B17",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B18",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B19",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B20",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B21",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B22",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B23",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B24",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B25",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B26",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B27",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B28",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B29",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B30",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B31",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B32",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B33",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B34",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B35",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B36",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B37",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B38",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": false
+  },
+  {
+   "id": "B39",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B40",
+   "version": "v2",
+   "judge_accept": true,
+   "reference_accept": true
+  },
+  {
+   "id": "B41",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B42",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B43",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B44",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B45",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B46",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B47",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B48",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B49",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  },
+  {
+   "id": "B50",
+   "version": "v2",
+   "judge_accept": false,
+   "reference_accept": true
+  }
+ ]
+}

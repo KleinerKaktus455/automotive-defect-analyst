@@ -1,0 +1,26 @@
+
+Investigate a campaign link
+HONDA RIDGELINE 2017 | Evidence date 20261213 | B08
+Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?
+  ODI 11415847 WIRING FOR THE BACKUP CAMERA HAS BEEN PINCHED BY THE TAILGATE OPENING TO THE POINT OF BREAKING THE WIRES AND THE PROTECTIVE LOOM. BACKUP CAMERA NO LON
+  ODI 11413184 THE REAR BACKUP CAMERA THAT IS USED EVERY SINGLE DAY HAS GONE COMPLETELY BLACK. THE WIRE HARNESS THAT RUNS FROM THE TRUCK TO THE TAILGATE HAVE SPLIT D
+Recommendation: matches recall | 1.08 s
+  investigation INCLA-RQ24011-42786#p2/PAGE TEXT https://static.nhtsa.gov/odi/inv/2024/INCLA-RQ24011-42786.pdf#page=2
+  recall 22V867000 https://www.nhtsa.gov/recalls?nhtsaId=22V867000
+
+Inspect a conflicting match
+FORD F-150 2017 | Evidence date 20261213 | B12
+Do these reports indicate a recurring failure that warrants analyst review, and is there a matching published recall?
+  ODI 11630756 … the 6r80 transmission lead frame failure. Driving down the freeway at speeds of 50-70 in 6th gear truck has down shifted into first causing loss of 
+  ODI 11630021 Driving down the road, truck started erratically shifting into 1st gear while going 55 mph on the highway. This was causing truck to jolt and drop spe
+Recommendation: matches recall | 0.23 s
+  investigation INOA-EA26001-10007#p2/PAGE TEXT https://static.nhtsa.gov/odi/inv/2026/INOA-EA26001-10007.pdf#page=2
+  recall 18V213000 https://www.nhtsa.gov/recalls?nhtsaId=18V213000
+Review: the reference campaign is 26V237000. Check the mechanism before accepting a link.
+
+Decline an unsupported question
+FORD MUSTANG 2017 | Evidence date 20221231 | B41
+What is the exact repair price in dollars for this owner?
+  ODI 11491191 I had a recall repaired on my 2017 Ford Mustang at a Ford dealership, the recall repair had to do with the backup/rearview camera not working properly
+  ODI 11491800 The contact owns a 2017 Ford Mustang. The contact stated that while driving at various speeds, the front driver's side and front passenger's side wind
+Recommendation: unsupported_question | 0.01 s

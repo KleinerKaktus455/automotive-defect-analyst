@@ -1,0 +1,20 @@
+{
+ "pdf_documents": 35,
+ "physical_pages": 124,
+ "chunks": 414,
+ "pages_with_native_text": 123,
+ "pages_with_readable_text": 124,
+ "ocr_pages": 1,
+ "anchor_checks": {
+  "PE23001": true,
+  "PE23015": true,
+  "PE24027": true,
+  "PE25002": true,
+  "RQ24013": true,
+  "PE22003": true,
+  "EA24002": true,
+  "PE21005": true
+ },
+ "distinct_cases": 50,
+ "distinct_complaints": 100
+}

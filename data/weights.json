@@ -1,0 +1,12 @@
+{
+ "small": {
+  "decoder_model_quantized.onnx": "7f090cbd1281a9c896a070b424ceb18df45da6e78d16895a14c72387708db216",
+  "encoder_model_quantized.onnx": "968ce399b8dcdfd4c36833db51e9f78f327f7272ee9e2777fc2b3c8693208e90",
+  "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+ },
+ "base": {
+  "decoder_model_quantized.onnx": "da32795e448c704c40a9bfd52eb0aefb3cd976555d0747ed0227c6653bad0410",
+  "spiece.model": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+  "encoder_model_quantized.onnx": "ea3f6bf594f5e4133311a59d54d3471ae2440bbe613bca398248c2bd32a5b6ec"
+ }
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "doc": "INOA-PE20013-1936",
+    "inv": "PE20013",
+    "url": "https://static.nhtsa.gov/odi/inv/2020/INOA-PE20013-1936.PDF",
+    "available": "20200810",
+    "pages": 2,
+    "sha256": "ed8c13edf1e6719da49b493e6e595d7faa16f67246473b757ca5df97a3f10130"
+  },
+  {
+    "doc": "INOA-PE23001-9380",
+    "inv": "PE23001",
+    "url": "https://static.nhtsa.gov/odi/inv/2023/INOA-PE23001-9380.PDF",
+    "available": "20230127",
+    "pages": 2,
+    "sha256": "97b9789d80707dd3ed03b376aac50920204eb62f431780456d52b2448306bf7e"
+  },
+  {
+    "doc": "INOA-PE24008-10868",
+    "inv": "PE24008",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INOA-PE24008-10868.pdf",
+    "available": "20240307",
+    "pages": 2,
+    "sha256": "17d190f64d16d00e2d436ff7d013f73dbf13cc84a2ef6b104194ecda3e6cb6ab"
+  },
+  {
+    "doc": "INOA-PE24027-20615",
+    "inv": "PE24027",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INOA-PE24027-20615.pdf",
+    "available": "20241003",
+    "pages": 2,
+    "sha256": "461076d1370347a7f6fda71ef750dfaa385c3204db7dfea6398d76b2664a9743"
+  },
+  {
+    "doc": "INOA-PE25002-10022",
+    "inv": "PE25002",
+    "url": "https://static.nhtsa.gov/odi/inv/2025/INOA-PE25002-10022.pdf",
+    "available": "20250321",
+    "pages": 2,
+    "sha256": "8953def7f23182c2f1cf8f74391edd35332c003d656c2e4871be482b267def8f"
+  },
+  {
+    "doc": "INOA-PE25008-18189",
+    "inv": "PE25008",
+    "url": "https://static.nhtsa.gov/odi/inv/2025/INOA-PE25008-18189.pdf",
+    "available": "20250820",
+    "pages": 2,
+    "sha256": "6a13304cd23f03bf894bf7fc958c1095436d90408caaa6afab14243bf0124cba"
+  },
+  {
+    "doc": "INOA-RQ24013-27484",
+    "inv": "RQ24013",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INOA-RQ24013-27484.pdf",
+    "available": "20241108",
+    "pages": 2,
+    "sha256": "35b601d56a79b6fbc5f8bc43bb1238c1827225052c17b045d35f88f763cc2a8a"
+  },
+  {
+    "doc": "INOA-EA24002-11766P1",
+    "inv": "EA24002",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INOA-EA24002-11766P1.pdf",
+    "available": "20240415",
+    "pages": 2,
+    "sha256": "a9185d39d6dcbc50e95088b757565518162c68923b975576ba5d009a45912e37"
+  },
+  {
+    "doc": "INOA-EA25002-10006",
+    "inv": "EA25002",
+    "url": "https://static.nhtsa.gov/odi/inv/2025/INOA-EA25002-10006.pdf",
+    "available": "20250117",
+    "pages": 2,
+    "sha256": "eb497dd6e53d1a23aafc3720e2920b63f676c9aa85ac90e2068a537fb7f9cb09"
+  },
+  {
+    "doc": "INOA-EA25004-10033",
+    "inv": "EA25004",
+    "url": "https://static.nhtsa.gov/odi/inv/2025/INOA-EA25004-10033.pdf",
+    "available": "20250326",
+    "pages": 2,
+    "sha256": "a21bcbd0d90124f5cfcefcb5a403cca3ca87bd1a0ffc180636ec3be0a8357070"
+  },
+  {
+    "doc": "INOA-EA26001-10007",
+    "inv": "EA26001",
+    "url": "https://static.nhtsa.gov/odi/inv/2026/INOA-EA26001-10007.pdf",
+    "available": "20260130",
+    "pages": 2,
+    "sha256": "21f3e7af34ead1f1678317a5ee11b3c89c3f2575e94b5e4f52a7b7d9480bd84f"
+  },
+  {
+    "doc": "INOA-EA25003-10011",
+    "inv": "EA25003",
+    "url": "https://static.nhtsa.gov/odi/inv/2025/INOA-EA25003-10011.pdf",
+    "available": "20250211",
+    "pages": 2,
+    "sha256": "eee29c277c74619d12eb668804f309a6c0f53d8e9154839acf6f0b90ec04362b"
+  },
+  {
+    "doc": "INOA-RQ24011-14033",
+    "inv": "RQ24011",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INOA-RQ24011-14033.pdf",
+    "available": "20240626",
+    "pages": 2,
+    "sha256": "2a2fa836cd1b09e50eba8ad94bfc4c5554357367bb9ffba98fe12b220f89099e"
+  },
+  {
+    "doc": "INCLA-RQ24011-42786",
+    "inv": "RQ24011",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INCLA-RQ24011-42786.pdf",
+    "available": "20250211",
+    "pages": 2,
+    "sha256": "4de001e62903f3bbe990a871a1e4acfefd41d0cf65ed326eed8f85f61efa1105"
+  },
+  {
+    "doc": "INOA-PE22011-9565",
+    "inv": "PE22011",
+    "url": "https://static.nhtsa.gov/odi/inv/2022/INOA-PE22011-9565.PDF",
+    "available": "20221128",
+    "pages": 1,
+    "sha256": "2916dabfa4ec59de988dfb9e83786e72c07b1c9a186f80804ba3d47241201262"
+  },
+  {
+    "doc": "INOA-RQ22004-6863",
+    "inv": "RQ22004",
+    "url": "https://static.nhtsa.gov/odi/inv/2022/INOA-RQ22004-6863.PDF",
+    "available": "20220808",
+    "pages": 1,
+    "sha256": "535e222ced5dc94940df9e58a081ddbd1a688a95e26c0e7913b295233a6f0865"
+  },
+  {
+    "doc": "INCLA-RQ22004-6425",
+    "inv": "RQ22004",
+    "url": "https://static.nhtsa.gov/odi/inv/2022/INCLA-RQ22004-6425.PDF",
+    "available": "20230324",
+    "pages": 2,
+    "sha256": "2fc9d5077d457fc65b818631c55730d47dff4b9525d7b5f9dfe0ee9c0d1d4fdd"
+  },
+  {
+    "doc": "INOA-PE21005-5918",
+    "inv": "PE21005",
+    "url": "https://static.nhtsa.gov/odi/inv/2021/INOA-PE21005-5918.PDF",
+    "available": "20210225",
+    "pages": 2,
+    "sha256": "ca29ce78798c01cd928db7e746206d58d7305084ab8e87649110112143682598"
+  },
+  {
+    "doc": "INCLA-PE21005-10097",
+    "inv": "PE21005",
+    "url": "https://static.nhtsa.gov/odi/inv/2021/INCLA-PE21005-10097.pdf",
+    "available": "20240812",
+    "pages": 3,
+    "sha256": "1199977611d0a75316973a73492295db983f814531b69d106ae88e1c73708e7e"
+  },
+  {
+    "doc": "INOA-PE23015-10500",
+    "inv": "PE23015",
+    "url": "https://static.nhtsa.gov/odi/inv/2023/INOA-PE23015-10500.pdf",
+    "available": "20230920",
+    "pages": 1,
+    "sha256": "d9c2dbbd7c208ceaf7fe39542171883273bc31a0a530816323a69969e8d81334"
+  },
+  {
+    "doc": "INCLA-EA17002-8587",
+    "inv": "EA17002",
+    "url": "https://static.nhtsa.gov/odi/inv/2017/INCLA-EA17002-8587.PDF",
+    "available": "20230117",
+    "pages": 46,
+    "sha256": "587b39b2f8500e96bb987787e6f301d652b59423f8f2043a34bddefa5ae6384b"
+  },
+  {
+    "doc": "INOA-EA17002-5925",
+    "inv": "EA17002",
+    "url": "https://static.nhtsa.gov/odi/inv/2017/INOA-EA17002-5925.PDF",
+    "available": "20170727",
+    "pages": 5,
+    "sha256": "52ab642e1d4a3cda65dfcc35e03d10f870b9bec4d1983518c1912a49d7c57977"
+  },
+  {
+    "doc": "INCLA-PE23021-10002",
+    "inv": "PE23021",
+    "url": "https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23021-10002.pdf",
+    "available": "20240729",
+    "pages": 2,
+    "sha256": "60cf79b0238d03fb1fc2af459500868546626558cd77a5c16dc8e8a1bff94c37"
+  },
+  {
+    "doc": "INOA-RQ24015-27689",
+    "inv": "RQ24015",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INOA-RQ24015-27689.pdf",
+    "available": "20241115",
+    "pages": 2,
+    "sha256": "663165bfe55897599693d7966aea2287224d3f820fb66b88aecd4da390290a8f"
+  },
+  {
+    "doc": "INCLA-PE18011-6690",
+    "inv": "PE18011",
+    "url": "https://static.nhtsa.gov/odi/inv/2018/INCLA-PE18011-6690.PDF",
+    "available": "20191212",
+    "pages": 2,
+    "sha256": "12ca62149991b3f648ea162b546393b445d914236b6e8f4e6576f83d06cd7ef4"
+  },
+  {
+    "doc": "INOA-RQ21001-4119",
+    "inv": "RQ21001",
+    "url": "https://static.nhtsa.gov/odi/inv/2021/INOA-RQ21001-4119.PDF",
+    "available": "20210115",
+    "pages": 1,
+    "sha256": "b6f9820eb5b849c786c7fb5869feb8936023ba31e3793303a8040cef11fe8627"
+  },
+  {
+    "doc": "INOA-PE18008-3750",
+    "inv": "PE18008",
+    "url": "https://static.nhtsa.gov/odi/inv/2018/INOA-PE18008-3750.PDF",
+    "available": "20180803",
+    "pages": 1,
+    "sha256": "218948fce2968fcea65783c56ff43118438d604af0cdc26d51cae8cb6bff3ef5"
+  },
+  {
+    "doc": "INCLA-PE24030-87695",
+    "inv": "PE24030",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INCLA-PE24030-87695.pdf",
+    "available": "20260202",
+    "pages": 2,
+    "sha256": "2ece896e4e3d2a426c8db24560f8107e872bff18f0f69eb4da501bdd04890fc5"
+  },
+  {
+    "doc": "INCLA-PE23001-16839",
+    "inv": "PE23001",
+    "url": "https://static.nhtsa.gov/odi/inv/2023/INCLA-PE23001-16839.pdf",
+    "available": "20240208",
+    "pages": 2,
+    "sha256": "2767beeacc5d4dfe7648f51c8952a72512ad59a39364c74d3e15edec12c23dd4"
+  },
+  {
+    "doc": "INOA-PE22003-5540",
+    "inv": "PE22003",
+    "url": "https://static.nhtsa.gov/odi/inv/2022/INOA-PE22003-5540.PDF",
+    "available": "20220221",
+    "pages": 2,
+    "sha256": "cb2af9ec5a9e0a1e66f2ec865d7ef7620d6c2e522e6f5424f08181f82f9a185e"
+  },
+  {
+    "doc": "INCLA-PE24019-85992",
+    "inv": "PE24019",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INCLA-PE24019-85992.pdf",
+    "available": "20250919",
+    "pages": 3,
+    "sha256": "74ca55c36fa08519b152579338f1265a5154a7f20d09e60e8d291e427529e7b8"
+  },
+  {
+    "doc": "INOA-PE24019-10093",
+    "inv": "PE24019",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INOA-PE24019-10093.pdf",
+    "available": "20240729",
+    "pages": 2,
+    "sha256": "76e3b85b354b330d5f0957803d578bf200230287caa876acf64b3cd16077fc8f"
+  },
+  {
+    "doc": "INCLA-RQ24013-85911",
+    "inv": "RQ24013",
+    "url": "https://static.nhtsa.gov/odi/inv/2024/INCLA-RQ24013-85911.pdf",
+    "available": "20250820",
+    "pages": 2,
+    "sha256": "1e54bbd1e94846dda5a1f6113dc3169dabb76b3cdee64f059bf8ac6df2c86e8c"
+  },
+  {
+    "doc": "INOA-DP23004-5930",
+    "inv": "DP23004",
+    "url": "https://static.nhtsa.gov/odi/inv/2023/INOA-DP23004-5930.PDF",
+    "available": "20230830",
+    "pages": 1,
+    "sha256": "e4805086453b0a346542bb28179dd6592dac9fcc526f6a90b3a7558f88bd7a08"
+  },
+  {
+    "doc": "INIM-EA25004-10072",
+    "inv": "EA25004",
+    "url": "https://static.nhtsa.gov/odi/inv/2025/INIM-EA25004-10072.pdf",
+    "available": "20261213",
+    "pages": 13,
+    "sha256": "8fed696de69d19058a91aaa1f753d30bde385430dcbda60465ad17af06f82295"
+  }
+]

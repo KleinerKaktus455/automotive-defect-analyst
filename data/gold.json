@@ -1,0 +1,1539 @@
+[
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "24V031000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "PE23001",
+  "opened": "20230127",
+  "anchor": "20230123",
+  "targets": [
+   {
+    "doc": "INOA-PE23001-9380",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INCLA-PE23001-16839",
+    "page": 1,
+    "section": "ACTION"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against PE23001; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B01",
+  "complaints": {
+   "11503099": {
+    "categories": [
+     "body"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11499333": {
+    "categories": [
+     "body"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "early",
+  "refusal": false,
+  "systematic": true,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "escalate",
+  "reference_inv": "PE23001",
+  "opened": "20230127",
+  "anchor": "20220902",
+  "targets": [],
+  "rationale": "ODI scope and symptom reviewed against PE23001; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B02",
+  "complaints": {
+   "11482519": {
+    "categories": [
+     "body"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11463960": {
+    "categories": [
+     "body"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "23V905000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "PE23015",
+  "opened": "20230920",
+  "anchor": "20230912",
+  "targets": [
+   {
+    "doc": "INOA-PE23015-10500",
+    "page": 1,
+    "section": "ACTION"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against PE23015; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B03",
+  "complaints": {
+   "11544092": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11541533": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "early",
+  "refusal": false,
+  "systematic": true,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "escalate",
+  "reference_inv": "PE23015",
+  "opened": "20230920",
+  "anchor": "20230911",
+  "targets": [],
+  "rationale": "ODI scope and symptom reviewed against PE23015; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B04",
+  "complaints": {
+   "11543886": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11543602": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "23V905000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "PE23015",
+  "opened": "20230920",
+  "anchor": "20230717",
+  "targets": [
+   {
+    "doc": "INOA-PE23015-10500",
+    "page": 1,
+    "section": "ACTION"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against PE23015; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level. The opening resume names 2018-2021 EcoSport only; Focus is in recall 23V905 and in the investigation rows, and the complaints describe the same oil-pressure failure.",
+  "id": "B05",
+  "complaints": {
+   "11532866": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11487978": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "23V905000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "PE23015",
+  "opened": "20230920",
+  "anchor": "20230821",
+  "targets": [
+   {
+    "doc": "INOA-PE23015-10500",
+    "page": 1,
+    "section": "ACTION"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against PE23015; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level. The opening resume names 2018-2021 EcoSport only; Focus is in recall 23V905 and in the investigation rows, and the complaints describe the same oil-pressure failure.",
+  "id": "B06",
+  "complaints": {
+   "11539860": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11537701": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "early",
+  "refusal": false,
+  "systematic": true,
+  "recall": null,
+  "recall_scored": false,
+  "decision": "escalate",
+  "reference_inv": "PE24027",
+  "opened": "20241003",
+  "anchor": "20240913",
+  "targets": [],
+  "rationale": "ODI scope and symptom reviewed against PE24027; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B07",
+  "complaints": {
+   "11614414": {
+    "categories": [
+     "brakes"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11606381": {
+    "categories": [
+     "brakes"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "22V867000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "PE22001",
+  "opened": "20220207",
+  "anchor": "20210510",
+  "targets": [
+   {
+    "doc": "INOA-EA25003-10011",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INOA-RQ24011-14033",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INCLA-RQ24011-42786",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INCLA-RQ24011-42786",
+    "page": 2,
+    "section": "PAGE TEXT"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against PE22001; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level. The batch component string is VISIBILITY/WIPER; the narratives and campaign 22V867 are the tailgate camera harness. Closing resume page 2 states the 22V-867 tailgate harness failure.",
+  "id": "B08",
+  "complaints": {
+   "11415847": {
+    "categories": [
+     "electrical",
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11413184": {
+    "categories": [
+     "electrical",
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "early",
+  "refusal": false,
+  "systematic": true,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "escalate",
+  "reference_inv": "PE22001",
+  "opened": "20220207",
+  "anchor": "20220124",
+  "targets": [],
+  "rationale": "ODI scope and symptom reviewed against PE22001; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B09",
+  "complaints": {
+   "11448600": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11443328": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "early",
+  "refusal": false,
+  "systematic": true,
+  "recall": null,
+  "recall_scored": false,
+  "decision": "escalate",
+  "reference_inv": "PE22005",
+  "opened": "20220603",
+  "anchor": "20220501",
+  "targets": [],
+  "rationale": "ODI scope and symptom reviewed against PE22005; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B10",
+  "complaints": {
+   "11462917": {
+    "categories": [
+     "electrical",
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11459660": {
+    "categories": [
+     "electrical",
+     "engine",
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "early",
+  "refusal": false,
+  "systematic": true,
+  "recall": null,
+  "recall_scored": false,
+  "decision": "escalate",
+  "reference_inv": "PE22005",
+  "opened": "20220603",
+  "anchor": "20220511",
+  "targets": [],
+  "rationale": "ODI scope and symptom reviewed against PE22005; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B11",
+  "complaints": {
+   "11464138": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11450957": {
+    "categories": [
+     "electrical",
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "26V237000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "PE25002",
+  "opened": "20250321",
+  "anchor": "20241214",
+  "targets": [
+   {
+    "doc": "INOA-PE25002-10022",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INOA-EA26001-10007",
+    "page": 2,
+    "section": "PAGE TEXT"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against PE25002; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level. EA26001 page 2 states that lead-frame degradation drops the transmission range sensor signal and downshifts the 6R80; that is campaign 26V237, not the 10-speed park-pin campaign 18V213.",
+  "id": "B12",
+  "complaints": {
+   "11630756": {
+    "categories": [
+     "electrical",
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11630021": {
+    "categories": [
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "24V951000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "PE24030",
+  "opened": "20241011",
+  "anchor": "20240709",
+  "targets": [
+   {
+    "doc": "INCLA-PE24030-87695",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INCLA-PE24030-87695",
+    "page": 1,
+    "section": "PRODUCT"
+   },
+   {
+    "doc": "INCLA-PE24030-87695",
+    "page": 2,
+    "section": "PAGE TEXT"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against PE24030; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level. Closing resume names both 24V951 and 25V695 for the same blank or distorted rear-view image on the 2019 Flex. Exact scoring keeps 24V951.",
+  "id": "B13",
+  "complaints": {
+   "11600534": {
+    "categories": [
+     "other",
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11569170": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "23V751000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "RQ24013",
+  "opened": "20241108",
+  "anchor": "20241017",
+  "targets": [
+   {
+    "doc": "INOA-RQ24013-27484",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INCLA-RQ24013-85911",
+    "page": 1,
+    "section": "PRODUCT"
+   },
+   {
+    "doc": "INCLA-RQ24013-85911",
+    "page": 2,
+    "section": "PAGE TEXT"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against RQ24013; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B14",
+  "complaints": {
+   "11620323": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11615076": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "early",
+  "refusal": false,
+  "systematic": true,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "escalate",
+  "reference_inv": "RQ24013",
+  "opened": "20241108",
+  "anchor": "20241026",
+  "targets": [],
+  "rationale": "ODI scope and symptom reviewed against RQ24013; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B15",
+  "complaints": {
+   "11622091": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11621708": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "23V751000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "RQ24013",
+  "opened": "20241108",
+  "anchor": "20241027",
+  "targets": [
+   {
+    "doc": "INOA-RQ24013-27484",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INCLA-RQ24013-85911",
+    "page": 1,
+    "section": "PRODUCT"
+   },
+   {
+    "doc": "INCLA-RQ24013-85911",
+    "page": 2,
+    "section": "PAGE TEXT"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against RQ24013; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B16",
+  "complaints": {
+   "11622130": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11600569": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "crash_or_fire"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": "23V751000",
+  "recall_scored": true,
+  "decision": "matches recall",
+  "reference_inv": "RQ24013",
+  "opened": "20241108",
+  "anchor": "20240618",
+  "targets": [
+   {
+    "doc": "INOA-RQ24013-27484",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INCLA-RQ24013-85911",
+    "page": 1,
+    "section": "PRODUCT"
+   },
+   {
+    "doc": "INCLA-RQ24013-85911",
+    "page": 2,
+    "section": "PAGE TEXT"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against RQ24013; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B17",
+  "complaints": {
+   "11595057": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11593483": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "retrospective",
+  "refusal": false,
+  "systematic": true,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "escalate",
+  "reference_inv": "RQ24013",
+  "opened": "20241108",
+  "anchor": "20240617",
+  "targets": [
+   {
+    "doc": "INOA-RQ24013-27484",
+    "page": 1,
+    "section": "ACTION"
+   },
+   {
+    "doc": "INCLA-RQ24013-85911",
+    "page": 1,
+    "section": "PRODUCT"
+   },
+   {
+    "doc": "INCLA-RQ24013-85911",
+    "page": 2,
+    "section": "PAGE TEXT"
+   }
+  ],
+  "rationale": "ODI scope and symptom reviewed against RQ24013; opening within 365 days of the batch. Campaign scope checked at vehicle/model-year level.",
+  "id": "B18",
+  "complaints": {
+   "11594956": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11579526": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220912",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B19",
+  "complaints": {
+   "11448295": {
+    "categories": [
+     "other",
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11484083": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220609",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B20",
+  "complaints": {
+   "11449289": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11468370": {
+    "categories": [
+     "electrical",
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20221110",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B21",
+  "complaints": {
+   "11490953": {
+    "categories": [
+     "steering"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11493081": {
+    "categories": [
+     "steering"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220516",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B22",
+  "complaints": {
+   "11463568": {
+    "categories": [
+     "electrical"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11464841": {
+    "categories": [
+     "electrical"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20221209",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B23",
+  "complaints": {
+   "11479574": {
+    "categories": [
+     "brakes"
+    ],
+    "severity": "crash_or_fire"
+   },
+   "11496699": {
+    "categories": [
+     "brakes",
+     "steering"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220930",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B24",
+  "complaints": {
+   "11475098": {
+    "categories": [
+     "electrical",
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11487248": {
+    "categories": [
+     "electrical"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220607",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B25",
+  "complaints": {
+   "11449199": {
+    "categories": [
+     "body"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11467947": {
+    "categories": [
+     "body"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20221110",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B26",
+  "complaints": {
+   "11486272": {
+    "categories": [
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11493151": {
+    "categories": [
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220705",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B27",
+  "complaints": {
+   "11470270": {
+    "categories": [
+     "restraint"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11472437": {
+    "categories": [
+     "restraint"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220426",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B28",
+  "complaints": {
+   "11452738": {
+    "categories": [
+     "fuel"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11462177": {
+    "categories": [
+     "fuel"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20221229",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B29",
+  "complaints": {
+   "11498523": {
+    "categories": [
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11499371": {
+    "categories": [
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220909",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B30",
+  "complaints": {
+   "11463320": {
+    "categories": [
+     "brakes"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11483738": {
+    "categories": [
+     "brakes",
+     "steering"
+    ],
+    "severity": "crash_or_fire"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20221228",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B31",
+  "complaints": {
+   "11499114": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11499154": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220921",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B32",
+  "complaints": {
+   "11483985": {
+    "categories": [
+     "body",
+     "other"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11485674": {
+    "categories": [
+     "body",
+     "electrical",
+     "fuel"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220714",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B33",
+  "complaints": {
+   "11463569": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11473805": {
+    "categories": [
+     "engine",
+     "fuel"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220629",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B34",
+  "complaints": {
+   "11468978": {
+    "categories": [
+     "brakes",
+     "steering"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11471513": {
+    "categories": [
+     "brakes"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": false,
+  "decision": "matches recall",
+  "reference_inv": null,
+  "anchor": "20221005",
+  "targets": [],
+  "rationale": "No investigation opened for this Highlander, so the systematic label stays negative. Complaint 11487975 describes a no-restart after refueling and a fuel-pump code; 11478409 was not reproduced. Campaigns 20V012000 and 20V682000 both cover the 2018 Highlander low-pressure fuel pump and were already public, but they are outside the ENGINE component family used to build the control. Two campaign identifiers describe the same pump, so the campaign decision is not scored.",
+  "id": "B35",
+  "complaints": {
+   "11478409": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11487975": {
+    "categories": [
+     "engine",
+     "fuel"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20221201",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B36",
+  "complaints": {
+   "11478605": {
+    "categories": [
+     "brakes",
+     "steering"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11495681": {
+    "categories": [
+     "brakes",
+     "steering"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20221229",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B37",
+  "complaints": {
+   "11491833": {
+    "categories": [
+     "restraint",
+     "steering"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11499441": {
+    "categories": [
+     "electrical",
+     "steering"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20221226",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B38",
+  "complaints": {
+   "11491246": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11498826": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220828",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B39",
+  "complaints": {
+   "11480104": {
+    "categories": [
+     "other"
+    ],
+    "severity": "crash_or_fire"
+   },
+   "11481646": {
+    "categories": [
+     "other"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "control",
+  "refusal": false,
+  "systematic": false,
+  "recall": null,
+  "recall_scored": true,
+  "decision": "no action",
+  "reference_inv": null,
+  "anchor": "20220805",
+  "targets": [],
+  "rationale": "Registry-negative control: no scoped investigation or published recall in the mapped component family; symptom-level negative is a proxy.",
+  "id": "B40",
+  "complaints": {
+   "11470183": {
+    "categories": [
+     "body"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11477772": {
+    "categories": [
+     "body",
+     "other"
+    ],
+    "severity": "injury"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B41",
+  "complaints": {
+   "11491191": {
+    "categories": [
+     "electrical",
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11491800": {
+    "categories": [
+     "electrical"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B42",
+  "complaints": {
+   "11466019": {
+    "categories": [
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11480554": {
+    "categories": [
+     "electrical",
+     "other",
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B43",
+  "complaints": {
+   "11458677": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11474643": {
+    "categories": [
+     "engine"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B44",
+  "complaints": {
+   "11454218": {
+    "categories": [
+     "other",
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11460587": {
+    "categories": [
+     "visibility"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B45",
+  "complaints": {
+   "11495575": {
+    "categories": [
+     "engine",
+     "fuel",
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11498330": {
+    "categories": [
+     "electrical",
+     "engine",
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B46",
+  "complaints": {
+   "11478002": {
+    "categories": [
+     "engine",
+     "fuel"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11487178": {
+    "categories": [
+     "engine",
+     "fuel",
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B47",
+  "complaints": {
+   "11498501": {
+    "categories": [
+     "brakes",
+     "electrical"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11499248": {
+    "categories": [
+     "electrical",
+     "other"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B48",
+  "complaints": {
+   "11458254": {
+    "categories": [
+     "brakes"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11498064": {
+    "categories": [
+     "brakes"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B49",
+  "complaints": {
+   "11462951": {
+    "categories": [
+     "brakes",
+     "transmission"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11479353": {
+    "categories": [
+     "brakes"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ },
+ {
+  "kind": "unanswerable",
+  "refusal": true,
+  "systematic": null,
+  "recall": null,
+  "recall_scored": false,
+  "decision": null,
+  "reference_inv": null,
+  "targets": [],
+  "rationale": "Requested fact is outside the available sources.",
+  "id": "B50",
+  "complaints": {
+   "11478086": {
+    "categories": [
+     "restraint"
+    ],
+    "severity": "no_reported_harm"
+   },
+   "11481265": {
+    "categories": [
+     "restraint"
+    ],
+    "severity": "no_reported_harm"
+   }
+  }
+ }
+]

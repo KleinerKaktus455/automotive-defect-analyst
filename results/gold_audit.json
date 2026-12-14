@@ -1,0 +1,185 @@
+{
+ "reviewed": "2026-12-13",
+ "method": "Compared each of 22 controls with investigations and recalls for the same make, model and year; compared scored campaigns with complaint text and recall descriptions; compared reference pages with the extracted section text.",
+ "development_set": "The 50 groups were used while the classifier and prompts were revised. The 500-complaint classifier check was not retouched.",
+ "rescored_from": "results/predictions.jsonl",
+ "models_rerun": false,
+ "judge_rerun": false,
+ "category_edits": [
+  {
+   "id": "B05",
+   "odi": "11532866",
+   "from": [
+    "engine",
+    "transmission"
+   ],
+   "to": [
+    "engine"
+   ]
+  },
+  {
+   "id": "B06",
+   "odi": "11537701",
+   "from": [
+    "engine",
+    "fuel",
+    "transmission"
+   ],
+   "to": [
+    "engine"
+   ]
+  },
+  {
+   "id": "B12",
+   "odi": "11630756",
+   "from": [
+    "electrical",
+    "engine",
+    "transmission"
+   ],
+   "to": [
+    "electrical",
+    "transmission"
+   ]
+  },
+  {
+   "id": "B20",
+   "odi": "11468370",
+   "from": [
+    "brakes",
+    "visibility"
+   ],
+   "to": [
+    "electrical",
+    "visibility"
+   ]
+  },
+  {
+   "id": "B22",
+   "odi": "11463568",
+   "from": [
+    "electrical",
+    "engine",
+    "visibility"
+   ],
+   "to": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "B22",
+   "odi": "11464841",
+   "from": [
+    "electrical",
+    "other",
+    "visibility"
+   ],
+   "to": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "B23",
+   "odi": "11496699",
+   "from": [
+    "brakes",
+    "fuel",
+    "steering"
+   ],
+   "to": [
+    "brakes",
+    "steering"
+   ]
+  },
+  {
+   "id": "B24",
+   "odi": "11487248",
+   "from": [
+    "electrical",
+    "visibility"
+   ],
+   "to": [
+    "electrical"
+   ]
+  },
+  {
+   "id": "B28",
+   "odi": "11462177",
+   "from": [
+    "electrical",
+    "fuel"
+   ],
+   "to": [
+    "fuel"
+   ]
+  },
+  {
+   "id": "B30",
+   "odi": "11483738",
+   "from": [
+    "brakes",
+    "engine"
+   ],
+   "to": [
+    "brakes",
+    "steering"
+   ]
+  },
+  {
+   "id": "B33",
+   "odi": "11473805",
+   "from": [
+    "fuel",
+    "other",
+    "visibility"
+   ],
+   "to": [
+    "engine",
+    "fuel"
+   ]
+  },
+  {
+   "id": "B35",
+   "odi": "11478409",
+   "from": [
+    "electrical",
+    "engine"
+   ],
+   "to": [
+    "engine"
+   ]
+  },
+  {
+   "id": "B39",
+   "odi": "11481646",
+   "from": [
+    "restraint"
+   ],
+   "to": [
+    "other"
+   ]
+  },
+  {
+   "id": "B39",
+   "odi": "11480104",
+   "from": [
+    "restraint"
+   ],
+   "to": [
+    "other"
+   ]
+  }
+ ],
+ "b35": "Campaign decision unscored. Systematic negative kept. 20V012000 and 20V682000 match the fuel-pump narrative but were outside the ENGINE family rule.",
+ "pdf": "Replaced the RQ24013 closing ACTION line, which does not name the defect, with the product line and page 2. Added the EA26001 lead-frame page for B12, the Flex camera pages that state the symptom for B13, and RQ24011 closing page 2 for B08, which describes the 22V-867 tailgate harness failure.",
+ "controls_kept": "The other 21 controls have no investigation in the complaint's component family and no recall whose description matches the stored symptom. Several pairs describe two different failures; systematic=false still fits.",
+ "campaigns_confirmed": [
+  "24V031000",
+  "23V905000",
+  "22V867000",
+  "26V237000",
+  "24V951000",
+  "23V751000"
+ ],
+ "focus_page_caveat": "PE23015 opening resume names EcoSport only. Focus oil-pressure complaints match recall 23V905 and the investigation rows."
+}

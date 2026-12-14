@@ -1,0 +1,18 @@
+{
+ "complaints": {
+  "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2020-2024.zip",
+  "sha256": "6b37006b90e6da2d923baa66725874ca0b882a659478adb28f681aae29595a1c"
+ },
+ "investigations": {
+  "url": "https://static.nhtsa.gov/odi/ffdd/inv/FLAT_INV.zip",
+  "sha256": "ca6388adf96a1b7bdfcd3baa5dc378a8d1dbf2dd2fde7fef514e7a57520e2268"
+ },
+ "recalls": {
+  "url": "https://static.nhtsa.gov/odi/ffdd/rcl/FLAT_RCL_POST_2010.zip",
+  "sha256": "5732902a3668a6773674893732221f4bb7c8abcf16cd5bb9f97da6000df85aab"
+ },
+ "training": {
+  "details": "classifier_audit.json",
+  "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2015-2019.zip"
+ }
+}

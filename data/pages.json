@@ -1,0 +1,870 @@
+[
+ {
+  "doc": "INOA-PE20013-1936",
+  "page": 1,
+  "native_characters": 3445,
+  "method": "native",
+  "characters": 3075
+ },
+ {
+  "doc": "INOA-PE20013-1936",
+  "page": 2,
+  "native_characters": 618,
+  "method": "native",
+  "characters": 596
+ },
+ {
+  "doc": "INOA-PE23001-9380",
+  "page": 1,
+  "native_characters": 3624,
+  "method": "native",
+  "characters": 3224
+ },
+ {
+  "doc": "INOA-PE23001-9380",
+  "page": 2,
+  "native_characters": 576,
+  "method": "native",
+  "characters": 558
+ },
+ {
+  "doc": "INOA-PE24008-10868",
+  "page": 1,
+  "native_characters": 2650,
+  "method": "native",
+  "characters": 2219
+ },
+ {
+  "doc": "INOA-PE24008-10868",
+  "page": 2,
+  "native_characters": 450,
+  "method": "native",
+  "characters": 427
+ },
+ {
+  "doc": "INOA-PE24027-20615",
+  "page": 1,
+  "native_characters": 2491,
+  "method": "native",
+  "characters": 2094
+ },
+ {
+  "doc": "INOA-PE24027-20615",
+  "page": 2,
+  "native_characters": 254,
+  "method": "native",
+  "characters": 243
+ },
+ {
+  "doc": "INOA-PE25002-10022",
+  "page": 1,
+  "native_characters": 2357,
+  "method": "native",
+  "characters": 1903
+ },
+ {
+  "doc": "INOA-PE25002-10022",
+  "page": 2,
+  "native_characters": 545,
+  "method": "native",
+  "characters": 507
+ },
+ {
+  "doc": "INOA-PE25008-18189",
+  "page": 1,
+  "native_characters": 2630,
+  "method": "native",
+  "characters": 2227
+ },
+ {
+  "doc": "INOA-PE25008-18189",
+  "page": 2,
+  "native_characters": 430,
+  "method": "native",
+  "characters": 414
+ },
+ {
+  "doc": "INOA-RQ24013-27484",
+  "page": 1,
+  "native_characters": 2240,
+  "method": "native",
+  "characters": 1803
+ },
+ {
+  "doc": "INOA-RQ24013-27484",
+  "page": 2,
+  "native_characters": 714,
+  "method": "native",
+  "characters": 676
+ },
+ {
+  "doc": "INOA-EA24002-11766P1",
+  "page": 1,
+  "native_characters": 0,
+  "method": "ocr",
+  "characters": 1481
+ },
+ {
+  "doc": "INOA-EA24002-11766P1",
+  "page": 2,
+  "native_characters": 1625,
+  "method": "native",
+  "characters": 1528
+ },
+ {
+  "doc": "INOA-EA25002-10006",
+  "page": 1,
+  "native_characters": 2231,
+  "method": "native",
+  "characters": 1815
+ },
+ {
+  "doc": "INOA-EA25002-10006",
+  "page": 2,
+  "native_characters": 1605,
+  "method": "native",
+  "characters": 1504
+ },
+ {
+  "doc": "INOA-EA25004-10033",
+  "page": 1,
+  "native_characters": 2215,
+  "method": "native",
+  "characters": 1680
+ },
+ {
+  "doc": "INOA-EA25004-10033",
+  "page": 2,
+  "native_characters": 2497,
+  "method": "native",
+  "characters": 2335
+ },
+ {
+  "doc": "INOA-EA26001-10007",
+  "page": 1,
+  "native_characters": 2649,
+  "method": "native",
+  "characters": 2187
+ },
+ {
+  "doc": "INOA-EA26001-10007",
+  "page": 2,
+  "native_characters": 4105,
+  "method": "native",
+  "characters": 3870
+ },
+ {
+  "doc": "INOA-EA25003-10011",
+  "page": 1,
+  "native_characters": 2286,
+  "method": "native",
+  "characters": 1867
+ },
+ {
+  "doc": "INOA-EA25003-10011",
+  "page": 2,
+  "native_characters": 2348,
+  "method": "native",
+  "characters": 2205
+ },
+ {
+  "doc": "INOA-RQ24011-14033",
+  "page": 1,
+  "native_characters": 2528,
+  "method": "native",
+  "characters": 2144
+ },
+ {
+  "doc": "INOA-RQ24011-14033",
+  "page": 2,
+  "native_characters": 1223,
+  "method": "native",
+  "characters": 1165
+ },
+ {
+  "doc": "INCLA-RQ24011-42786",
+  "page": 1,
+  "native_characters": 2352,
+  "method": "native",
+  "characters": 1913
+ },
+ {
+  "doc": "INCLA-RQ24011-42786",
+  "page": 2,
+  "native_characters": 2487,
+  "method": "native",
+  "characters": 2343
+ },
+ {
+  "doc": "INOA-PE22011-9565",
+  "page": 1,
+  "native_characters": 2531,
+  "method": "native",
+  "characters": 2179
+ },
+ {
+  "doc": "INOA-RQ22004-6863",
+  "page": 1,
+  "native_characters": 3324,
+  "method": "native",
+  "characters": 2978
+ },
+ {
+  "doc": "INCLA-RQ22004-6425",
+  "page": 1,
+  "native_characters": 3841,
+  "method": "native",
+  "characters": 3465
+ },
+ {
+  "doc": "INCLA-RQ22004-6425",
+  "page": 2,
+  "native_characters": 1367,
+  "method": "native",
+  "characters": 1323
+ },
+ {
+  "doc": "INOA-PE21005-5918",
+  "page": 1,
+  "native_characters": 3225,
+  "method": "native",
+  "characters": 2834
+ },
+ {
+  "doc": "INOA-PE21005-5918",
+  "page": 2,
+  "native_characters": 175,
+  "method": "native",
+  "characters": 169
+ },
+ {
+  "doc": "INCLA-PE21005-10097",
+  "page": 1,
+  "native_characters": 2166,
+  "method": "native",
+  "characters": 1703
+ },
+ {
+  "doc": "INCLA-PE21005-10097",
+  "page": 2,
+  "native_characters": 4440,
+  "method": "native",
+  "characters": 4156
+ },
+ {
+  "doc": "INCLA-PE21005-10097",
+  "page": 3,
+  "native_characters": 1725,
+  "method": "native",
+  "characters": 1634
+ },
+ {
+  "doc": "INOA-PE23015-10500",
+  "page": 1,
+  "native_characters": 2488,
+  "method": "native",
+  "characters": 2099
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 1,
+  "native_characters": 2256,
+  "method": "native",
+  "characters": 2256
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 2,
+  "native_characters": 840,
+  "method": "native",
+  "characters": 840
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 3,
+  "native_characters": 3322,
+  "method": "native",
+  "characters": 3117
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 4,
+  "native_characters": 3293,
+  "method": "native",
+  "characters": 2939
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 5,
+  "native_characters": 3029,
+  "method": "native",
+  "characters": 2698
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 6,
+  "native_characters": 2914,
+  "method": "native",
+  "characters": 2690
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 7,
+  "native_characters": 3084,
+  "method": "native",
+  "characters": 2746
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 8,
+  "native_characters": 3382,
+  "method": "native",
+  "characters": 3025
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 9,
+  "native_characters": 2995,
+  "method": "native",
+  "characters": 2647
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 10,
+  "native_characters": 2694,
+  "method": "native",
+  "characters": 2283
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 11,
+  "native_characters": 2553,
+  "method": "native",
+  "characters": 2455
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 12,
+  "native_characters": 3389,
+  "method": "native",
+  "characters": 2521
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 13,
+  "native_characters": 3105,
+  "method": "native",
+  "characters": 2462
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 14,
+  "native_characters": 3469,
+  "method": "native",
+  "characters": 2600
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 15,
+  "native_characters": 2894,
+  "method": "native",
+  "characters": 2543
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 16,
+  "native_characters": 3347,
+  "method": "native",
+  "characters": 2521
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 17,
+  "native_characters": 2390,
+  "method": "native",
+  "characters": 2171
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 18,
+  "native_characters": 3230,
+  "method": "native",
+  "characters": 2885
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 19,
+  "native_characters": 3608,
+  "method": "native",
+  "characters": 3342
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 20,
+  "native_characters": 3869,
+  "method": "native",
+  "characters": 3751
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 21,
+  "native_characters": 3869,
+  "method": "native",
+  "characters": 3751
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 22,
+  "native_characters": 3869,
+  "method": "native",
+  "characters": 3751
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 23,
+  "native_characters": 2982,
+  "method": "native",
+  "characters": 2869
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 24,
+  "native_characters": 238,
+  "method": "native",
+  "characters": 152
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 25,
+  "native_characters": 234,
+  "method": "native",
+  "characters": 148
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 26,
+  "native_characters": 233,
+  "method": "native",
+  "characters": 147
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 27,
+  "native_characters": 148,
+  "method": "native",
+  "characters": 67
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 28,
+  "native_characters": 629,
+  "method": "native",
+  "characters": 208
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 29,
+  "native_characters": 1040,
+  "method": "native",
+  "characters": 673
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 30,
+  "native_characters": 1004,
+  "method": "native",
+  "characters": 613
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 31,
+  "native_characters": 909,
+  "method": "native",
+  "characters": 462
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 32,
+  "native_characters": 641,
+  "method": "native",
+  "characters": 263
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 33,
+  "native_characters": 926,
+  "method": "native",
+  "characters": 557
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 34,
+  "native_characters": 861,
+  "method": "native",
+  "characters": 484
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 35,
+  "native_characters": 1265,
+  "method": "native",
+  "characters": 748
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 36,
+  "native_characters": 659,
+  "method": "native",
+  "characters": 316
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 37,
+  "native_characters": 727,
+  "method": "native",
+  "characters": 378
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 38,
+  "native_characters": 655,
+  "method": "native",
+  "characters": 310
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 39,
+  "native_characters": 743,
+  "method": "native",
+  "characters": 398
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 40,
+  "native_characters": 760,
+  "method": "native",
+  "characters": 415
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 41,
+  "native_characters": 778,
+  "method": "native",
+  "characters": 409
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 42,
+  "native_characters": 648,
+  "method": "native",
+  "characters": 303
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 43,
+  "native_characters": 658,
+  "method": "native",
+  "characters": 313
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 44,
+  "native_characters": 2124,
+  "method": "native",
+  "characters": 1457
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 45,
+  "native_characters": 1204,
+  "method": "native",
+  "characters": 571
+ },
+ {
+  "doc": "INCLA-EA17002-8587",
+  "page": 46,
+  "native_characters": 520,
+  "method": "native",
+  "characters": 172
+ },
+ {
+  "doc": "INOA-EA17002-5925",
+  "page": 1,
+  "native_characters": 3908,
+  "method": "native",
+  "characters": 3457
+ },
+ {
+  "doc": "INOA-EA17002-5925",
+  "page": 2,
+  "native_characters": 2030,
+  "method": "native",
+  "characters": 1969
+ },
+ {
+  "doc": "INOA-EA17002-5925",
+  "page": 3,
+  "native_characters": 3416,
+  "method": "native",
+  "characters": 3375
+ },
+ {
+  "doc": "INOA-EA17002-5925",
+  "page": 4,
+  "native_characters": 3401,
+  "method": "native",
+  "characters": 3360
+ },
+ {
+  "doc": "INOA-EA17002-5925",
+  "page": 5,
+  "native_characters": 395,
+  "method": "native",
+  "characters": 391
+ },
+ {
+  "doc": "INCLA-PE23021-10002",
+  "page": 1,
+  "native_characters": 2134,
+  "method": "native",
+  "characters": 1677
+ },
+ {
+  "doc": "INCLA-PE23021-10002",
+  "page": 2,
+  "native_characters": 2123,
+  "method": "native",
+  "characters": 2006
+ },
+ {
+  "doc": "INOA-RQ24015-27689",
+  "page": 1,
+  "native_characters": 2308,
+  "method": "native",
+  "characters": 1869
+ },
+ {
+  "doc": "INOA-RQ24015-27689",
+  "page": 2,
+  "native_characters": 1499,
+  "method": "native",
+  "characters": 1413
+ },
+ {
+  "doc": "INCLA-PE18011-6690",
+  "page": 1,
+  "native_characters": 3404,
+  "method": "native",
+  "characters": 3053
+ },
+ {
+  "doc": "INCLA-PE18011-6690",
+  "page": 2,
+  "native_characters": 678,
+  "method": "native",
+  "characters": 651
+ },
+ {
+  "doc": "INOA-RQ21001-4119",
+  "page": 1,
+  "native_characters": 2906,
+  "method": "native",
+  "characters": 2567
+ },
+ {
+  "doc": "INOA-PE18008-3750",
+  "page": 1,
+  "native_characters": 2326,
+  "method": "native",
+  "characters": 1972
+ },
+ {
+  "doc": "INCLA-PE24030-87695",
+  "page": 1,
+  "native_characters": 2427,
+  "method": "native",
+  "characters": 1946
+ },
+ {
+  "doc": "INCLA-PE24030-87695",
+  "page": 2,
+  "native_characters": 2937,
+  "method": "native",
+  "characters": 2767
+ },
+ {
+  "doc": "INCLA-PE23001-16839",
+  "page": 1,
+  "native_characters": 2509,
+  "method": "native",
+  "characters": 2064
+ },
+ {
+  "doc": "INCLA-PE23001-16839",
+  "page": 2,
+  "native_characters": 2464,
+  "method": "native",
+  "characters": 2332
+ },
+ {
+  "doc": "INOA-PE22003-5540",
+  "page": 1,
+  "native_characters": 2934,
+  "method": "native",
+  "characters": 2572
+ },
+ {
+  "doc": "INOA-PE22003-5540",
+  "page": 2,
+  "native_characters": 3802,
+  "method": "native",
+  "characters": 3710
+ },
+ {
+  "doc": "INCLA-PE24019-85992",
+  "page": 1,
+  "native_characters": 2160,
+  "method": "native",
+  "characters": 1614
+ },
+ {
+  "doc": "INCLA-PE24019-85992",
+  "page": 2,
+  "native_characters": 3397,
+  "method": "native",
+  "characters": 3193
+ },
+ {
+  "doc": "INCLA-PE24019-85992",
+  "page": 3,
+  "native_characters": 584,
+  "method": "native",
+  "characters": 556
+ },
+ {
+  "doc": "INOA-PE24019-10093",
+  "page": 1,
+  "native_characters": 2235,
+  "method": "native",
+  "characters": 1815
+ },
+ {
+  "doc": "INOA-PE24019-10093",
+  "page": 2,
+  "native_characters": 719,
+  "method": "native",
+  "characters": 679
+ },
+ {
+  "doc": "INCLA-RQ24013-85911",
+  "page": 1,
+  "native_characters": 2225,
+  "method": "native",
+  "characters": 1633
+ },
+ {
+  "doc": "INCLA-RQ24013-85911",
+  "page": 2,
+  "native_characters": 1470,
+  "method": "native",
+  "characters": 1395
+ },
+ {
+  "doc": "INOA-DP23004-5930",
+  "page": 1,
+  "native_characters": 2487,
+  "method": "native",
+  "characters": 2114
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 1,
+  "native_characters": 2015,
+  "method": "native",
+  "characters": 1903
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 2,
+  "native_characters": 3774,
+  "method": "native",
+  "characters": 3563
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 3,
+  "native_characters": 3107,
+  "method": "native",
+  "characters": 2901
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 4,
+  "native_characters": 2765,
+  "method": "native",
+  "characters": 2559
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 5,
+  "native_characters": 2844,
+  "method": "native",
+  "characters": 2642
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 6,
+  "native_characters": 2908,
+  "method": "native",
+  "characters": 2712
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 7,
+  "native_characters": 2815,
+  "method": "native",
+  "characters": 2722
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 8,
+  "native_characters": 1926,
+  "method": "native",
+  "characters": 1757
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 9,
+  "native_characters": 3820,
+  "method": "native",
+  "characters": 3773
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 10,
+  "native_characters": 3821,
+  "method": "native",
+  "characters": 3774
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 11,
+  "native_characters": 3821,
+  "method": "native",
+  "characters": 3774
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 12,
+  "native_characters": 2430,
+  "method": "native",
+  "characters": 2399
+ },
+ {
+  "doc": "INIM-EA25004-10072",
+  "page": 13,
+  "native_characters": 3215,
+  "method": "native",
+  "characters": 3168
+ }
+]
