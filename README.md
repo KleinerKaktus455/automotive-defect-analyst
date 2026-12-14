@@ -38,7 +38,6 @@ python analyst.py --case B41 --version baseline
 | results/metrics.json, results/errors.json, results/predictions.jsonl | Headline numbers after the gold review, the error list, and individual answers |
 | results/metrics_before_gold_audit.json, results/gold_audit.json | Numbers from before the 13 December 2026 review, and the list of gold edits |
 | REPORT.md, slides/overview.html | Evaluation report and slides |
-| slides/speech.md | Spoken text for the slides |
 | results/traces.jsonl, results/judge.json, results/safety.json | Model calls, the judge check, and the guard experiment |
 | data/classifier_audit.json, results/data_audit.json | An extra 500 complaints for classification, and the corpus checks |
 | results/demo_backup.mp4 | Backup video of a demo that was actually run |
